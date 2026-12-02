@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastUpdated": "2026-12-01T20:15:47+01:00",
+  "lastUpdated": "2026-12-02T12:45:59+01:00",
   "sourceUrls": {
     "club": "https://www.lirf.dz/ar/club/733",
     "ranking": "https://www.lirf.dz/ar/ranking",
@@ -3666,8 +3666,8 @@
     {
       "id": "226470",
       "round": 10,
-      "kickoff": null,
-      "venue": null,
+      "kickoff": "2026-12-12T15:00:00+01:00",
+      "venue": "Souidani Boujemaa Stadium, Guelma",
       "home": "732",
       "away": "733",
       "status": "scheduled",
@@ -4507,7 +4507,7 @@
       "playerId": null,
       "clubId": "736",
       "shirt": null,
-      "goals": 13,
+      "goals": 14,
       "matches": null,
       "name": {
         "ar": "ضربات الجزاء",
@@ -4518,9 +4518,9 @@
     },
     {
       "playerId": null,
-      "clubId": "736",
+      "clubId": "884",
       "shirt": null,
-      "goals": 13,
+      "goals": 14,
       "matches": null,
       "name": {
         "ar": "عرض الكل",
@@ -4531,7 +4531,7 @@
     },
     {
       "playerId": null,
-      "clubId": "884",
+      "clubId": "736",
       "shirt": null,
       "goals": 13,
       "matches": null,
@@ -4934,6 +4934,19 @@
     },
     {
       "playerId": null,
+      "clubId": "736",
+      "shirt": 11,
+      "goals": 3,
+      "matches": null,
+      "name": {
+        "ar": "MADANI OUASSIM GHEDABNIA",
+        "latin": "Madani Ouassim Ghedabnia",
+        "en": "Madani Ouassim Ghedabnia"
+      },
+      "rank": 35
+    },
+    {
+      "playerId": null,
       "clubId": "884",
       "shirt": 18,
       "goals": 3,
@@ -4943,10 +4956,10 @@
         "latin": "Foued Bouaita",
         "en": "Foued Bouaita"
       },
-      "rank": 35
+      "rank": 36
     },
     {
-      "rank": 36,
+      "rank": 37,
       "playerId": null,
       "clubId": "651",
       "shirt": 25,
@@ -4959,7 +4972,7 @@
       }
     },
     {
-      "rank": 37,
+      "rank": 38,
       "playerId": null,
       "clubId": "734",
       "shirt": 27,
@@ -4972,7 +4985,20 @@
       }
     },
     {
-      "rank": 38,
+      "rank": 39,
+      "playerId": null,
+      "clubId": "997",
+      "shirt": 9,
+      "goals": 2,
+      "matches": 2,
+      "name": {
+        "ar": "بومسحل منصف",
+        "latin": "Mounsif Boumeshal",
+        "en": "Mounsif Boumeshal"
+      }
+    },
+    {
+      "rank": 40,
       "playerId": null,
       "clubId": "1036",
       "shirt": 21,
@@ -4985,7 +5011,7 @@
       }
     },
     {
-      "rank": 39,
+      "rank": 41,
       "playerId": null,
       "clubId": "1036",
       "shirt": 24,
@@ -4998,7 +5024,7 @@
       }
     },
     {
-      "rank": 40,
+      "rank": 42,
       "playerId": null,
       "clubId": "728",
       "shirt": 7,
@@ -5011,7 +5037,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 43,
       "playerId": null,
       "clubId": "731",
       "shirt": 6,
@@ -5024,7 +5050,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 44,
       "playerId": "43990",
       "clubId": "733",
       "shirt": 18,
@@ -5037,7 +5063,7 @@
       }
     },
     {
-      "rank": 43,
+      "rank": 45,
       "playerId": null,
       "clubId": "891",
       "shirt": 9,
@@ -5050,7 +5076,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 46,
       "playerId": null,
       "clubId": "732",
       "shirt": 21,
@@ -5063,7 +5089,7 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 47,
       "playerId": null,
       "clubId": "736",
       "shirt": 15,
@@ -5086,7 +5112,7 @@
         "latin": "Abdessamed Meloussi",
         "en": "Abdessamed Meloussi"
       },
-      "rank": 46
+      "rank": 48
     },
     {
       "playerId": null,
@@ -5099,7 +5125,7 @@
         "latin": "Abdeldjalil Djemal",
         "en": "Abdeldjalil Djemal"
       },
-      "rank": 47
+      "rank": 49
     },
     {
       "playerId": null,
@@ -5112,7 +5138,7 @@
         "latin": "Hassene Kriter",
         "en": "Hassene Kriter"
       },
-      "rank": 48
+      "rank": 50
     },
     {
       "playerId": null,
@@ -5125,20 +5151,7 @@
         "latin": "Amine Atchoum",
         "en": "Amine Atchoum"
       },
-      "rank": 49
-    },
-    {
-      "playerId": null,
-      "clubId": "736",
-      "shirt": 11,
-      "goals": 2,
-      "matches": null,
-      "name": {
-        "ar": "MADANI OUASSIM GHEDABNIA",
-        "latin": "Madani Ouassim Ghedabnia",
-        "en": "Madani Ouassim Ghedabnia"
-      },
-      "rank": 50
+      "rank": 51
     },
     {
       "playerId": null,
@@ -5151,7 +5164,7 @@
         "latin": "Massinissa Ould Taleb",
         "en": "Massinissa Ould Taleb"
       },
-      "rank": 51
+      "rank": 52
     },
     {
       "playerId": null,
@@ -5164,7 +5177,7 @@
         "latin": "ضربات الجزاء",
         "en": "ضربات الجزاء"
       },
-      "rank": 52
+      "rank": 53
     },
     {
       "playerId": null,
@@ -5177,7 +5190,7 @@
         "latin": "عرض الكل",
         "en": "عرض الكل"
       },
-      "rank": 53
+      "rank": 54
     },
     {
       "playerId": null,
@@ -5190,10 +5203,10 @@
         "latin": "Akram Anes Ouaddah",
         "en": "Akram Anes Ouaddah"
       },
-      "rank": 54
+      "rank": 55
     },
     {
-      "rank": 55,
+      "rank": 56,
       "playerId": null,
       "clubId": "728",
       "shirt": 23,
@@ -5206,7 +5219,7 @@
       }
     },
     {
-      "rank": 56,
+      "rank": 57,
       "playerId": null,
       "clubId": "729",
       "shirt": 5,
@@ -5219,7 +5232,7 @@
       }
     },
     {
-      "rank": 57,
+      "rank": 58,
       "playerId": null,
       "clubId": "891",
       "shirt": 11,
@@ -5232,7 +5245,7 @@
       }
     },
     {
-      "rank": 58,
+      "rank": 59,
       "playerId": null,
       "clubId": "937",
       "shirt": 25,
@@ -5245,7 +5258,7 @@
       }
     },
     {
-      "rank": 59,
+      "rank": 60,
       "playerId": null,
       "clubId": "997",
       "shirt": 21,
@@ -5255,19 +5268,6 @@
         "ar": "درغوم شعيب",
         "latin": "Chouaib Derghoume",
         "en": "Chouaib Derghoume"
-      }
-    },
-    {
-      "rank": 60,
-      "playerId": null,
-      "clubId": "997",
-      "shirt": 9,
-      "goals": 1,
-      "matches": 2,
-      "name": {
-        "ar": "بومسحل منصف",
-        "latin": "Mounsif Boumeshal",
-        "en": "Mounsif Boumeshal"
       }
     },
     {
@@ -5701,6 +5701,45 @@
     },
     {
       "playerId": null,
+      "clubId": "823",
+      "shirt": 8,
+      "goals": 1,
+      "matches": null,
+      "name": {
+        "ar": "OUSSAMA BOULAABA",
+        "latin": "Oussama Boulaaba",
+        "en": "Oussama Boulaaba"
+      },
+      "rank": 94
+    },
+    {
+      "playerId": null,
+      "clubId": "823",
+      "shirt": 15,
+      "goals": 1,
+      "matches": null,
+      "name": {
+        "ar": "SEIF EDDINE BOUNAAS",
+        "latin": "Seif Eddine Bounaas",
+        "en": "Seif Eddine Bounaas"
+      },
+      "rank": 95
+    },
+    {
+      "playerId": null,
+      "clubId": "823",
+      "shirt": 25,
+      "goals": 1,
+      "matches": null,
+      "name": {
+        "ar": "YOUCEF BOUKOUS",
+        "latin": "Youcef Boukous",
+        "en": "Youcef Boukous"
+      },
+      "rank": 96
+    },
+    {
+      "playerId": null,
       "clubId": "884",
       "shirt": 13,
       "goals": 1,
@@ -5710,7 +5749,7 @@
         "latin": "Ilyes Neghra",
         "en": "Ilyes Neghra"
       },
-      "rank": 94
+      "rank": 97
     },
     {
       "playerId": null,
@@ -5723,7 +5762,7 @@
         "latin": "Mohamed Chakib Smaine",
         "en": "Mohamed Chakib Smaine"
       },
-      "rank": 95
+      "rank": 98
     },
     {
       "playerId": null,
@@ -5736,7 +5775,7 @@
         "latin": "Mousaab Bouzeghaia",
         "en": "Mousaab Bouzeghaia"
       },
-      "rank": 96
+      "rank": 99
     },
     {
       "playerId": null,
@@ -5749,7 +5788,7 @@
         "latin": "Kheireddin Boutarfa",
         "en": "Kheireddin Boutarfa"
       },
-      "rank": 97
+      "rank": 100
     },
     {
       "playerId": null,
@@ -5762,7 +5801,7 @@
         "latin": "Mohamed Aimen Akziz",
         "en": "Mohamed Aimen Akziz"
       },
-      "rank": 98
+      "rank": 101
     },
     {
       "playerId": null,
@@ -5775,7 +5814,7 @@
         "latin": "Moslah Khannoussi",
         "en": "Moslah Khannoussi"
       },
-      "rank": 99
+      "rank": 102
     },
     {
       "playerId": null,
@@ -5788,7 +5827,7 @@
         "latin": "Lembarek Atrous",
         "en": "Lembarek Atrous"
       },
-      "rank": 100
+      "rank": 103
     },
     {
       "playerId": null,
@@ -5801,7 +5840,7 @@
         "latin": "Mohamed Salah Hamidani",
         "en": "Mohamed Salah Hamidani"
       },
-      "rank": 101
+      "rank": 104
     },
     {
       "playerId": null,
@@ -5814,7 +5853,7 @@
         "latin": "Mohammed Boutebiba",
         "en": "Mohammed Boutebiba"
       },
-      "rank": 102
+      "rank": 105
     }
   ],
   "roundResults": [
