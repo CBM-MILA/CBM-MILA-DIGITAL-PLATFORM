@@ -695,7 +695,28 @@
   },
   "lastNoNewsAt": "2026-12-01T03:01:27+01:00",
   "queuedNotifications": {
-    "events": [],
+    "events": [
+      {
+        "kind": "kickoff",
+        "matchId": "226572",
+        "kickoff": "2026-12-05T15:00:00+01:00",
+        "tag": "cbm-ko-226572",
+        "url": "./#/home",
+        "ar": {
+          "title": "📅 موعد مباراة شباب ميلة — الجولة 23",
+          "body": "إتحاد بوخضرة ضد شباب ميلة · الموعد: 2026-12-05 15:00"
+        },
+        "fr": {
+          "title": "📅 Horaire du Match — Journée 23",
+          "body": "CBM Mila · Coup d'envoi : 2026-12-05 15:00"
+        },
+        "en": {
+          "title": "📅 Match Schedule — Round 23",
+          "body": "CBM Mila · Kickoff: 2026-12-05 15:00"
+        },
+        "eventKey": "226572:kickoff:2026-12-05T15:00:00+01:00"
+      }
+    ],
     "telegram": [
       {
         "message": "📣 <b>جديد على موقع الرابطة!</b> 🔔\n🕒 2026-12-02 17:06 (توقيت الجزائر)\n\n━━━━━━━━━━━━━━\n\n🥇 <b>الهدّافون</b>\n⚽ عرض الكل (شباب ميلة) — <b>14</b> ⬆️ +2\n\n🔥 هيا شباب ميلة! 🔴⚪ تابع التفاصيل من الأزرار 👇",
@@ -748,6 +769,31 @@
           ]
         ],
         "_attempts": 1
+      },
+      {
+        "message": "📣 <b>جديد على موقع الرابطة!</b> 🔔\n🕒 2026-12-03 19:09 (توقيت الجزائر)\n\n━━━━━━━━━━━━━━\n\n🆕 <b>تحدّد موعد مباراة الجولة 23!</b> 📅\n⚽ إتحاد بوخضرة ⚔️ شباب ميلة\n🗓 السبت 5 ديسمبر 2026\n⏰ 15:00 (توقيت الجزائر)\n⏳ بعد يوم و19 ساعة\n📍 يُحدّد لاحقاً\n\n🔥 هيا شباب ميلة! 🔴⚪ تابع التفاصيل من الأزرار 👇",
+        "buttons": [
+          [
+            {
+              "text": "🌐 افتح المنصة",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/"
+            },
+            {
+              "text": "📊 الترتيب",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/table"
+            }
+          ],
+          [
+            {
+              "text": "⚽ المباريات",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/matches"
+            },
+            {
+              "text": "👕 التشكيلة",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/squad"
+            }
+          ]
+        ]
       }
     ]
   }

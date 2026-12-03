@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastUpdated": "2026-12-03T16:49:27+01:00",
+  "lastUpdated": "2026-12-03T19:09:49+01:00",
   "sourceUrls": {
     "club": "https://www.lirf.dz/ar/club/733",
     "ranking": "https://www.lirf.dz/ar/ranking",
@@ -4017,7 +4017,7 @@
     {
       "id": "226572",
       "round": 23,
-      "kickoff": null,
+      "kickoff": "2026-12-05T15:00:00+01:00",
       "venue": null,
       "home": "884",
       "away": "733",
