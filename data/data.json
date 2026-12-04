@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastUpdated": "2026-12-03T19:09:49+01:00",
+  "lastUpdated": "2026-12-04T08:36:20+01:00",
   "sourceUrls": {
     "club": "https://www.lirf.dz/ar/club/733",
     "ranking": "https://www.lirf.dz/ar/ranking",
@@ -4751,7 +4751,20 @@
       "rank": 20
     },
     {
-      "rank": 21,
+      "playerId": null,
+      "clubId": "997",
+      "shirt": null,
+      "goals": 7,
+      "matches": null,
+      "name": {
+        "ar": "ضربات الجزاء",
+        "latin": "ضربات الجزاء",
+        "en": "ضربات الجزاء"
+      },
+      "rank": 21
+    },
+    {
+      "rank": 22,
       "playerId": null,
       "clubId": "736",
       "shirt": 17,
@@ -4762,19 +4775,6 @@
         "latin": "Ahmed Benlemkherbeche",
         "en": "Ahmed Benlemkherbeche"
       }
-    },
-    {
-      "playerId": null,
-      "clubId": "997",
-      "shirt": null,
-      "goals": 6,
-      "matches": null,
-      "name": {
-        "ar": "ضربات الجزاء",
-        "latin": "ضربات الجزاء",
-        "en": "ضربات الجزاء"
-      },
-      "rank": 22
     },
     {
       "rank": 23,
