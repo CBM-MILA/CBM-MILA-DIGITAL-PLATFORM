@@ -713,7 +713,7 @@
       "updatedAt": "2026-12-04T21:28:31+01:00"
     }
   },
-  "lastNoNewsAt": "2026-12-04T20:03:49+01:00",
+  "lastNoNewsAt": "2026-12-05T02:47:54+01:00",
   "queuedNotifications": {
     "events": [],
     "telegram": [
@@ -768,6 +768,31 @@
           ]
         ],
         "_attempts": 1
+      },
+      {
+        "message": "😴 <b>لا جديد حالياً</b> 🙌\n✅ فحصتُ موقع الرابطة الساعة 02:47 ولا توجد أي تغييرات 🔍\n📊 ترتيب شباب ميلة: <b>#3</b> · 16 نقطة 🎯\n⏳ المباراة القادمة: شباب ميلة ⚔️ النادي الرياضي وفاق سوق اهراس\n   🗓 السبت 5 ديسمبر 2026 · ⏰ 15:00 — بعد 12 ساعة و12 دقيقة\n🔔 سأخبرك فور حدوث أي تحديث! 🚀",
+        "buttons": [
+          [
+            {
+              "text": "🌐 افتح المنصة",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/"
+            },
+            {
+              "text": "📊 الترتيب",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/table"
+            }
+          ],
+          [
+            {
+              "text": "⚽ المباريات",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/matches"
+            },
+            {
+              "text": "👕 التشكيلة",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/squad"
+            }
+          ]
+        ]
       }
     ]
   }
