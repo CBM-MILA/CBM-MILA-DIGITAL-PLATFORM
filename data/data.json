@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastUpdated": "2026-12-05T21:00:57+01:00",
+  "lastUpdated": "2026-12-06T02:41:18+01:00",
   "sourceUrls": {
     "club": "https://www.lirf.dz/ar/club/733",
     "ranking": "https://www.lirf.dz/ar/ranking",
@@ -4861,9 +4861,9 @@
     },
     {
       "playerId": null,
-      "clubId": "733",
+      "clubId": "736",
       "shirt": null,
-      "goals": 14,
+      "goals": 15,
       "matches": null,
       "name": {
         "ar": "عرض الكل",
@@ -4874,7 +4874,7 @@
     },
     {
       "playerId": null,
-      "clubId": "884",
+      "clubId": "733",
       "shirt": null,
       "goals": 14,
       "matches": null,
@@ -4892,22 +4892,22 @@
       "goals": 14,
       "matches": null,
       "name": {
-        "ar": "ضربات الجزاء",
-        "latin": "ضربات الجزاء",
-        "en": "ضربات الجزاء"
+        "ar": "عرض الكل",
+        "latin": "عرض الكل",
+        "en": "عرض الكل"
       },
       "rank": 5
     },
     {
       "playerId": null,
-      "clubId": "736",
+      "clubId": "884",
       "shirt": null,
-      "goals": 13,
+      "goals": 14,
       "matches": null,
       "name": {
-        "ar": "عرض الكل",
-        "latin": "عرض الكل",
-        "en": "عرض الكل"
+        "ar": "ضربات الجزاء",
+        "latin": "ضربات الجزاء",
+        "en": "ضربات الجزاء"
       },
       "rank": 6
     },
@@ -5082,6 +5082,19 @@
     },
     {
       "playerId": null,
+      "clubId": "823",
+      "shirt": null,
+      "goals": 7,
+      "matches": null,
+      "name": {
+        "ar": "ضربات الجزاء",
+        "latin": "ضربات الجزاء",
+        "en": "ضربات الجزاء"
+      },
+      "rank": 20
+    },
+    {
+      "playerId": null,
       "clubId": "997",
       "shirt": null,
       "goals": 7,
@@ -5091,7 +5104,7 @@
         "latin": "عرض الكل",
         "en": "عرض الكل"
       },
-      "rank": 20
+      "rank": 21
     },
     {
       "playerId": null,
@@ -5104,10 +5117,10 @@
         "latin": "ضربات الجزاء",
         "en": "ضربات الجزاء"
       },
-      "rank": 21
+      "rank": 22
     },
     {
-      "rank": 22,
+      "rank": 23,
       "playerId": "49698",
       "clubId": "733",
       "shirt": 17,
@@ -5120,7 +5133,7 @@
       }
     },
     {
-      "rank": 23,
+      "rank": 24,
       "playerId": null,
       "clubId": "736",
       "shirt": 17,
@@ -5133,7 +5146,7 @@
       }
     },
     {
-      "rank": 24,
+      "rank": 25,
       "playerId": null,
       "clubId": "727",
       "shirt": 18,
@@ -5156,7 +5169,7 @@
         "latin": "ضربات الجزاء",
         "en": "ضربات الجزاء"
       },
-      "rank": 25
+      "rank": 26
     },
     {
       "playerId": null,
@@ -5169,10 +5182,10 @@
         "latin": "عرض الكل",
         "en": "عرض الكل"
       },
-      "rank": 26
+      "rank": 27
     },
     {
-      "rank": 27,
+      "rank": 28,
       "playerId": null,
       "clubId": "651",
       "shirt": 27,
@@ -5185,7 +5198,7 @@
       }
     },
     {
-      "rank": 28,
+      "rank": 29,
       "playerId": null,
       "clubId": "728",
       "shirt": 26,
@@ -5198,7 +5211,7 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 30,
       "playerId": null,
       "clubId": "732",
       "shirt": 10,
@@ -5221,10 +5234,10 @@
         "latin": "بن لمخربش أحمد",
         "en": "بن لمخربش أحمد"
       },
-      "rank": 30
+      "rank": 31
     },
     {
-      "rank": 31,
+      "rank": 32,
       "playerId": null,
       "clubId": "891",
       "shirt": 14,
@@ -5247,7 +5260,7 @@
         "latin": "Mohammed Bouleghalegh",
         "en": "Mohammed Bouleghalegh"
       },
-      "rank": 32
+      "rank": 33
     },
     {
       "playerId": null,
@@ -5260,7 +5273,7 @@
         "latin": "Hassene Kriter",
         "en": "Hassene Kriter"
       },
-      "rank": 33
+      "rank": 34
     },
     {
       "playerId": null,
@@ -5273,7 +5286,7 @@
         "latin": "Amine Atchoum",
         "en": "Amine Atchoum"
       },
-      "rank": 34
+      "rank": 35
     },
     {
       "playerId": "51164",
@@ -5286,7 +5299,7 @@
         "latin": "Rabah Dekhmouche",
         "en": "Rabah Dekhmouche"
       },
-      "rank": 35
+      "rank": 36
     },
     {
       "playerId": null,
@@ -5299,7 +5312,7 @@
         "latin": "Mossaab Raid Elouma Garah",
         "en": "Mossaab Raid Elouma Garah"
       },
-      "rank": 36
+      "rank": 37
     },
     {
       "playerId": null,
@@ -5312,7 +5325,7 @@
         "latin": "Madani Ouassim Ghedabnia",
         "en": "Madani Ouassim Ghedabnia"
       },
-      "rank": 37
+      "rank": 38
     },
     {
       "playerId": null,
@@ -5325,7 +5338,7 @@
         "latin": "Massinissa Ould Taleb",
         "en": "Massinissa Ould Taleb"
       },
-      "rank": 38
+      "rank": 39
     },
     {
       "playerId": null,
@@ -5338,10 +5351,10 @@
         "latin": "Foued Bouaita",
         "en": "Foued Bouaita"
       },
-      "rank": 39
+      "rank": 40
     },
     {
-      "rank": 40,
+      "rank": 41,
       "playerId": null,
       "clubId": "651",
       "shirt": 25,
@@ -5354,7 +5367,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 42,
       "playerId": null,
       "clubId": "734",
       "shirt": 27,
@@ -5367,7 +5380,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 43,
       "playerId": null,
       "clubId": "997",
       "shirt": 9,
@@ -5380,7 +5393,7 @@
       }
     },
     {
-      "rank": 43,
+      "rank": 44,
       "playerId": null,
       "clubId": "1036",
       "shirt": 21,
@@ -5393,7 +5406,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "playerId": null,
       "clubId": "1036",
       "shirt": 24,
@@ -5406,7 +5419,7 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 46,
       "playerId": null,
       "clubId": "728",
       "shirt": 7,
@@ -5419,7 +5432,7 @@
       }
     },
     {
-      "rank": 46,
+      "rank": 47,
       "playerId": null,
       "clubId": "731",
       "shirt": 6,
@@ -5432,7 +5445,7 @@
       }
     },
     {
-      "rank": 47,
+      "rank": 48,
       "playerId": "43990",
       "clubId": "733",
       "shirt": 18,
@@ -5445,7 +5458,7 @@
       }
     },
     {
-      "rank": 48,
+      "rank": 49,
       "playerId": "40725",
       "clubId": "733",
       "shirt": 9,
@@ -5458,7 +5471,7 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 50,
       "playerId": null,
       "clubId": "891",
       "shirt": 9,
@@ -5471,7 +5484,7 @@
       }
     },
     {
-      "rank": 50,
+      "rank": 51,
       "playerId": null,
       "clubId": "732",
       "shirt": 21,
@@ -5484,7 +5497,7 @@
       }
     },
     {
-      "rank": 51,
+      "rank": 52,
       "playerId": null,
       "clubId": "736",
       "shirt": 15,
@@ -5507,7 +5520,7 @@
         "latin": "Abdessamed Meloussi",
         "en": "Abdessamed Meloussi"
       },
-      "rank": 52
+      "rank": 53
     },
     {
       "playerId": null,
@@ -5520,7 +5533,7 @@
         "latin": "Abdeldjalil Djemal",
         "en": "Abdeldjalil Djemal"
       },
-      "rank": 53
+      "rank": 54
     },
     {
       "playerId": "377274",
@@ -5533,7 +5546,7 @@
         "latin": "Hassen Ogbi Benhadouche",
         "en": "Hassen Ogbi Benhadouche"
       },
-      "rank": 54
+      "rank": 55
     },
     {
       "playerId": null,
@@ -5545,19 +5558,6 @@
         "ar": "TAHA MOUADH MOUFFOK",
         "latin": "Taha Mouadh Mouffok",
         "en": "Taha Mouadh Mouffok"
-      },
-      "rank": 55
-    },
-    {
-      "playerId": null,
-      "clubId": "823",
-      "shirt": null,
-      "goals": 2,
-      "matches": null,
-      "name": {
-        "ar": "ضربات الجزاء",
-        "latin": "ضربات الجزاء",
-        "en": "ضربات الجزاء"
       },
       "rank": 56
     },
