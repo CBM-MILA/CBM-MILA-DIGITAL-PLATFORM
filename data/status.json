@@ -761,7 +761,7 @@
       "updatedAt": "2026-12-07T02:53:50+01:00"
     }
   },
-  "lastNoNewsAt": "2026-12-07T02:53:39+01:00",
+  "lastNoNewsAt": "2026-12-07T12:32:15+01:00",
   "queuedNotifications": {
     "events": [],
     "telegram": [
@@ -790,6 +790,31 @@
           ]
         ],
         "_attempts": 1
+      },
+      {
+        "message": "😴 <b>لا جديد حالياً</b> 🙌\n✅ فحصتُ موقع الرابطة الساعة 12:32 ولا توجد أي تغييرات 🔍\n📊 ترتيب شباب ميلة: <b>#3</b> · 19 نقطة 🎯\n⏳ المباراة القادمة: نصر الفجوج ⚔️ شباب ميلة\n   🗓 السبت 12 ديسمبر 2026 · ⏰ 15:00 — بعد 5 أيام وساعتين\n🔔 سأخبرك فور حدوث أي تحديث! 🚀",
+        "buttons": [
+          [
+            {
+              "text": "🌐 افتح المنصة",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/"
+            },
+            {
+              "text": "📊 الترتيب",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/table"
+            }
+          ],
+          [
+            {
+              "text": "⚽ المباريات",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/matches"
+            },
+            {
+              "text": "👕 التشكيلة",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/squad"
+            }
+          ]
+        ]
       }
     ]
   }
