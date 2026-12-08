@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastUpdated": "2026-12-07T12:32:15+01:00",
+  "lastUpdated": "2026-12-08T02:59:05+01:00",
   "sourceUrls": {
     "club": "https://www.lirf.dz/ar/club/733",
     "ranking": "https://www.lirf.dz/ar/ranking",
@@ -4033,7 +4033,7 @@
     {
       "id": "226479",
       "round": 11,
-      "kickoff": null,
+      "kickoff": "2026-12-18T15:00:00+01:00",
       "venue": "Stade Belkacem Belaid, Mila",
       "home": "733",
       "away": "727",
@@ -4060,8 +4060,8 @@
     {
       "id": "226488",
       "round": 12,
-      "kickoff": null,
-      "venue": null,
+      "kickoff": "2026-12-22T15:00:00+01:00",
+      "venue": "Ain M’lila (Khelifi Touhami Zoubir)",
       "home": "651",
       "away": "733",
       "status": "scheduled",
@@ -5953,6 +5953,19 @@
     },
     {
       "playerId": null,
+      "clubId": "729",
+      "shirt": 0,
+      "goals": 1,
+      "matches": null,
+      "name": {
+        "ar": "GHERRAZ ABDELWADOUD",
+        "latin": "Gherraz Abdelwadoud",
+        "en": "Gherraz Abdelwadoud"
+      },
+      "rank": 87
+    },
+    {
+      "playerId": null,
       "clubId": "731",
       "shirt": 21,
       "goals": 1,
@@ -5962,7 +5975,7 @@
         "latin": "Oussama Gadouchi",
         "en": "Oussama Gadouchi"
       },
-      "rank": 87
+      "rank": 88
     },
     {
       "playerId": null,
@@ -5975,7 +5988,7 @@
         "latin": "Anes Abderrahim Khellaf",
         "en": "Anes Abderrahim Khellaf"
       },
-      "rank": 88
+      "rank": 89
     },
     {
       "playerId": null,
@@ -5988,7 +6001,7 @@
         "latin": "Nour El Islam Hadjoudj",
         "en": "Nour El Islam Hadjoudj"
       },
-      "rank": 89
+      "rank": 90
     },
     {
       "playerId": null,
@@ -6001,7 +6014,7 @@
         "latin": "Brahim Aissaoui",
         "en": "Brahim Aissaoui"
       },
-      "rank": 90
+      "rank": 91
     },
     {
       "playerId": null,
@@ -6014,7 +6027,7 @@
         "latin": "Oussama Touahri",
         "en": "Oussama Touahri"
       },
-      "rank": 91
+      "rank": 92
     },
     {
       "playerId": null,
@@ -6027,7 +6040,7 @@
         "latin": "Khalid Boudraa",
         "en": "Khalid Boudraa"
       },
-      "rank": 92
+      "rank": 93
     },
     {
       "playerId": null,
@@ -6040,7 +6053,7 @@
         "latin": "Malik Segani",
         "en": "Malik Segani"
       },
-      "rank": 93
+      "rank": 94
     },
     {
       "playerId": "51990",
@@ -6053,7 +6066,7 @@
         "latin": "Salah Eddine Khabia",
         "en": "Salah Eddine Khabia"
       },
-      "rank": 94
+      "rank": 95
     },
     {
       "playerId": "47553",
@@ -6066,7 +6079,7 @@
         "latin": "Borhane Boudaba",
         "en": "Borhane Boudaba"
       },
-      "rank": 95
+      "rank": 96
     },
     {
       "playerId": null,
@@ -6079,7 +6092,7 @@
         "latin": "Mouad Alioua",
         "en": "Mouad Alioua"
       },
-      "rank": 96
+      "rank": 97
     },
     {
       "playerId": null,
@@ -6092,7 +6105,7 @@
         "latin": "Ayoub Aouab",
         "en": "Ayoub Aouab"
       },
-      "rank": 97
+      "rank": 98
     },
     {
       "playerId": null,
@@ -6105,7 +6118,7 @@
         "latin": "Abdelkader Bennafla Bekkouche",
         "en": "Abdelkader Bennafla Bekkouche"
       },
-      "rank": 98
+      "rank": 99
     },
     {
       "playerId": null,
@@ -6118,7 +6131,7 @@
         "latin": "Oussama Boulaaba",
         "en": "Oussama Boulaaba"
       },
-      "rank": 99
+      "rank": 100
     },
     {
       "playerId": null,
@@ -6131,7 +6144,7 @@
         "latin": "Seif Eddine Bounaas",
         "en": "Seif Eddine Bounaas"
       },
-      "rank": 100
+      "rank": 101
     },
     {
       "playerId": null,
@@ -6144,7 +6157,7 @@
         "latin": "Youcef Boukous",
         "en": "Youcef Boukous"
       },
-      "rank": 101
+      "rank": 102
     },
     {
       "playerId": null,
@@ -6157,7 +6170,7 @@
         "latin": "Mohammed Amine Belaouira",
         "en": "Mohammed Amine Belaouira"
       },
-      "rank": 102
+      "rank": 103
     },
     {
       "playerId": null,
@@ -6170,7 +6183,7 @@
         "latin": "Redha Mohamed El Hadi Bounaib",
         "en": "Redha Mohamed El Hadi Bounaib"
       },
-      "rank": 103
+      "rank": 104
     },
     {
       "playerId": null,
@@ -6183,7 +6196,7 @@
         "latin": "Ilyes Neghra",
         "en": "Ilyes Neghra"
       },
-      "rank": 104
+      "rank": 105
     },
     {
       "playerId": null,
@@ -6196,7 +6209,7 @@
         "latin": "Mohamed Chakib Smaine",
         "en": "Mohamed Chakib Smaine"
       },
-      "rank": 105
+      "rank": 106
     },
     {
       "playerId": null,
@@ -6209,7 +6222,7 @@
         "latin": "Mousaab Bouzeghaia",
         "en": "Mousaab Bouzeghaia"
       },
-      "rank": 106
+      "rank": 107
     },
     {
       "playerId": null,
@@ -6222,7 +6235,7 @@
         "latin": "Kheireddin Boutarfa",
         "en": "Kheireddin Boutarfa"
       },
-      "rank": 107
+      "rank": 108
     },
     {
       "playerId": null,
@@ -6235,7 +6248,7 @@
         "latin": "Mohamed Aimen Akziz",
         "en": "Mohamed Aimen Akziz"
       },
-      "rank": 108
+      "rank": 109
     },
     {
       "playerId": null,
@@ -6248,7 +6261,7 @@
         "latin": "Moslah Khannoussi",
         "en": "Moslah Khannoussi"
       },
-      "rank": 109
+      "rank": 110
     },
     {
       "playerId": null,
@@ -6261,7 +6274,7 @@
         "latin": "Mohamed Salah Hamidani",
         "en": "Mohamed Salah Hamidani"
       },
-      "rank": 110
+      "rank": 111
     },
     {
       "playerId": null,
@@ -6274,7 +6287,7 @@
         "latin": "Billal Benmokhtar",
         "en": "Billal Benmokhtar"
       },
-      "rank": 111
+      "rank": 112
     },
     {
       "playerId": null,
@@ -6287,7 +6300,7 @@
         "latin": "Mohammed Boutebiba",
         "en": "Mohammed Boutebiba"
       },
-      "rank": 112
+      "rank": 113
     }
   ],
   "roundResults": [
