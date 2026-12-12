@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastUpdated": "2026-12-12T05:11:33+01:00",
+  "lastUpdated": "2026-12-12T20:46:19+01:00",
   "sourceUrls": {
     "club": "https://www.lirf.dz/ar/club/733",
     "ranking": "https://www.lirf.dz/ar/ranking",
@@ -115,7 +115,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/43091",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 9,
+        "appearances": 10,
         "goals": 0,
         "yellowCards": 0,
         "redCards": 0
@@ -137,7 +137,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/62230",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 9,
+        "appearances": 10,
         "goals": 0,
         "yellowCards": 0,
         "redCards": 0
@@ -181,7 +181,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/72760",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 8,
+        "appearances": 9,
         "goals": 0,
         "yellowCards": 1,
         "redCards": 0
@@ -203,7 +203,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/42007",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 6,
+        "appearances": 7,
         "goals": 0,
         "yellowCards": 1,
         "redCards": 0
@@ -225,7 +225,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/36975",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 9,
+        "appearances": 10,
         "goals": 0,
         "yellowCards": 0,
         "redCards": 0
@@ -247,9 +247,9 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/46519",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 8,
+        "appearances": 9,
         "goals": 0,
-        "yellowCards": 1,
+        "yellowCards": 2,
         "redCards": 0
       }
     },
@@ -269,7 +269,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/58378",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 9,
+        "appearances": 10,
         "goals": 0,
         "yellowCards": 1,
         "redCards": 0
@@ -313,9 +313,9 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/47553",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 9,
+        "appearances": 10,
         "goals": 1,
-        "yellowCards": 3,
+        "yellowCards": 4,
         "redCards": 0
       }
     },
@@ -335,7 +335,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/42302",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 7,
+        "appearances": 8,
         "goals": 0,
         "yellowCards": 0,
         "redCards": 0
@@ -357,7 +357,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/40940",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 9,
+        "appearances": 10,
         "goals": 0,
         "yellowCards": 1,
         "redCards": 0
@@ -379,8 +379,8 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/377274",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 9,
-        "goals": 2,
+        "appearances": 10,
+        "goals": 3,
         "yellowCards": 1,
         "redCards": 0
       }
@@ -401,7 +401,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/52968",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 5,
+        "appearances": 6,
         "goals": 0,
         "yellowCards": 0,
         "redCards": 0
@@ -423,7 +423,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/69852",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 6,
+        "appearances": 7,
         "goals": 0,
         "yellowCards": 0,
         "redCards": 0
@@ -467,7 +467,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/48886",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 8,
+        "appearances": 9,
         "goals": 0,
         "yellowCards": 2,
         "redCards": 0
@@ -489,7 +489,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/130839",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 5,
+        "appearances": 6,
         "goals": 0,
         "yellowCards": 1,
         "redCards": 0
@@ -555,7 +555,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/52586",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 2,
+        "appearances": 3,
         "goals": 0,
         "yellowCards": 0,
         "redCards": 0
@@ -621,9 +621,9 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/49698",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 9,
-        "goals": 6,
-        "yellowCards": 1,
+        "appearances": 10,
+        "goals": 8,
+        "yellowCards": 2,
         "redCards": 0
       }
     },
@@ -643,7 +643,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/43990",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 6,
+        "appearances": 7,
         "goals": 2,
         "yellowCards": 0,
         "redCards": 0
@@ -665,7 +665,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/58346",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 6,
+        "appearances": 7,
         "goals": 0,
         "yellowCards": 0,
         "redCards": 0
@@ -687,9 +687,9 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/51164",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 8,
+        "appearances": 9,
         "goals": 3,
-        "yellowCards": 1,
+        "yellowCards": 2,
         "redCards": 0
       }
     }
@@ -4010,23 +4010,376 @@
       "venue": "Souidani Boujemaa Stadium, Guelma",
       "home": "732",
       "away": "733",
-      "status": "scheduled",
-      "score": null,
-      "referees": [],
-      "events": [],
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "referees": [
+        "شعوبي محمد لمين",
+        "قاوة كريم",
+        "بسكري العيد"
+      ],
+      "events": [
+        {
+          "minute": 6,
+          "type": "goal",
+          "team": "733",
+          "playerId": "377274",
+          "playerName": null
+        },
+        {
+          "minute": 18,
+          "type": "yellow",
+          "team": "732",
+          "playerId": null,
+          "playerName": "Yasser BERBACHE"
+        },
+        {
+          "minute": 20,
+          "type": "goal",
+          "team": "733",
+          "playerId": "49698",
+          "playerName": null
+        },
+        {
+          "minute": 21,
+          "type": "goal",
+          "team": "732",
+          "playerId": null,
+          "playerName": "غالمي عثمان"
+        },
+        {
+          "minute": 25,
+          "type": "yellow",
+          "team": "732",
+          "playerId": null,
+          "playerName": "بورقبي محمد أمين"
+        },
+        {
+          "minute": 44,
+          "type": "yellow",
+          "team": "733",
+          "playerId": "51164",
+          "playerName": null
+        },
+        {
+          "minute": 45,
+          "type": "sub-in",
+          "team": "733",
+          "playerId": "42302",
+          "playerName": null,
+          "relatedPlayerId": "51164",
+          "relatedPlayerName": null
+        },
+        {
+          "minute": 45,
+          "type": "sub-out",
+          "team": "733",
+          "playerId": "51164",
+          "playerName": null,
+          "relatedPlayerId": "42302",
+          "relatedPlayerName": null
+        },
+        {
+          "minute": 58,
+          "type": "sub-in",
+          "team": "732",
+          "playerId": null,
+          "playerName": "سقاني مليك",
+          "relatedPlayerId": null,
+          "relatedPlayerName": "Yasser BERBACHE"
+        },
+        {
+          "minute": 58,
+          "type": "sub-out",
+          "team": "732",
+          "playerId": null,
+          "playerName": "Yasser BERBACHE",
+          "relatedPlayerId": null,
+          "relatedPlayerName": "سقاني مليك"
+        },
+        {
+          "minute": 58,
+          "type": "sub-in",
+          "team": "732",
+          "playerId": null,
+          "playerName": "طواهري اسامة",
+          "relatedPlayerId": null,
+          "relatedPlayerName": "صالح صالح محمود اسلام"
+        },
+        {
+          "minute": 58,
+          "type": "sub-out",
+          "team": "732",
+          "playerId": null,
+          "playerName": "صالح صالح محمود اسلام",
+          "relatedPlayerId": null,
+          "relatedPlayerName": "طواهري اسامة"
+        },
+        {
+          "minute": 68,
+          "type": "sub-in",
+          "team": "733",
+          "playerId": "58346",
+          "playerName": null,
+          "relatedPlayerId": "130839",
+          "relatedPlayerName": null
+        },
+        {
+          "minute": 68,
+          "type": "sub-out",
+          "team": "733",
+          "playerId": "130839",
+          "playerName": null,
+          "relatedPlayerId": "58346",
+          "relatedPlayerName": null
+        },
+        {
+          "minute": 77,
+          "type": "sub-in",
+          "team": "732",
+          "playerId": null,
+          "playerName": "بوحرود هاشم",
+          "relatedPlayerId": null,
+          "relatedPlayerName": "بوكعبن غلام"
+        },
+        {
+          "minute": 77,
+          "type": "sub-out",
+          "team": "732",
+          "playerId": null,
+          "playerName": "بوكعبن غلام",
+          "relatedPlayerId": null,
+          "relatedPlayerName": "بوحرود هاشم"
+        },
+        {
+          "minute": 79,
+          "type": "goal",
+          "team": "733",
+          "playerId": "49698",
+          "playerName": null
+        },
+        {
+          "minute": 79,
+          "type": "yellow",
+          "team": "733",
+          "playerId": "49698",
+          "playerName": null
+        },
+        {
+          "minute": 83,
+          "type": "goal",
+          "team": "732",
+          "playerId": null,
+          "playerName": "غالمي عثمان"
+        },
+        {
+          "minute": 84,
+          "type": "sub-in",
+          "team": "732",
+          "playerId": null,
+          "playerName": "بوزكورة علاء الدين",
+          "relatedPlayerId": null,
+          "relatedPlayerName": "مخناش عبد الناصر"
+        },
+        {
+          "minute": 84,
+          "type": "sub-out",
+          "team": "732",
+          "playerId": null,
+          "playerName": "مخناش عبد الناصر",
+          "relatedPlayerId": null,
+          "relatedPlayerName": "بوزكورة علاء الدين"
+        },
+        {
+          "minute": 86,
+          "type": "sub-in",
+          "team": "733",
+          "playerId": "42007",
+          "playerName": null,
+          "relatedPlayerId": "49698",
+          "relatedPlayerName": null
+        },
+        {
+          "minute": 86,
+          "type": "sub-out",
+          "team": "733",
+          "playerId": "49698",
+          "playerName": null,
+          "relatedPlayerId": "42007",
+          "relatedPlayerName": null
+        },
+        {
+          "minute": 86,
+          "type": "sub-in",
+          "team": "733",
+          "playerId": "72760",
+          "playerName": null,
+          "relatedPlayerId": "377274",
+          "relatedPlayerName": null
+        },
+        {
+          "minute": 86,
+          "type": "sub-out",
+          "team": "733",
+          "playerId": "377274",
+          "playerName": null,
+          "relatedPlayerId": "72760",
+          "relatedPlayerName": null
+        },
+        {
+          "minute": 88,
+          "type": "yellow",
+          "team": "733",
+          "playerId": "46519",
+          "playerName": null
+        },
+        {
+          "minute": 90,
+          "type": "yellow",
+          "team": "733",
+          "playerId": "47553",
+          "playerName": null
+        }
+      ],
       "lineups": {
         "home": {
-          "starters": [],
-          "bench": [],
-          "coach": null
+          "starters": [
+            {
+              "playerName": "عريبي زين الدين"
+            },
+            {
+              "playerName": "بوترعة حسام"
+            },
+            {
+              "playerName": "بورقبي محمد أمين"
+            },
+            {
+              "playerName": "عبدة خير الدين"
+            },
+            {
+              "playerName": "بودراع خالد"
+            },
+            {
+              "playerName": "بوكعبن غلام"
+            },
+            {
+              "playerName": "مخناش عبد الناصر"
+            },
+            {
+              "playerName": "براهمية أسامة"
+            },
+            {
+              "playerName": "صالح صالح محمود اسلام"
+            },
+            {
+              "playerName": "Yasser BERBACHE"
+            },
+            {
+              "playerName": "غالمي عثمان"
+            }
+          ],
+          "bench": [
+            {
+              "playerName": "ماضي جمال"
+            },
+            {
+              "playerName": "بولحفة عائظ"
+            },
+            {
+              "playerName": "بودور ثامر"
+            },
+            {
+              "playerName": "طواهري اسامة"
+            },
+            {
+              "playerName": "ختال خالد"
+            },
+            {
+              "playerName": "بوحرود هاشم"
+            },
+            {
+              "playerName": "سقاني مليك"
+            },
+            {
+              "playerName": "بوزكورة علاء الدين"
+            },
+            {
+              "playerName": "عوابدي آدم"
+            }
+          ],
+          "coach": "غلاب سمير"
         },
         "away": {
-          "starters": [],
-          "bench": [],
-          "coach": null
+          "starters": [
+            {
+              "playerId": "43091"
+            },
+            {
+              "playerId": "36975"
+            },
+            {
+              "playerId": "46519"
+            },
+            {
+              "playerId": "58378"
+            },
+            {
+              "playerId": "47553"
+            },
+            {
+              "playerId": "40940"
+            },
+            {
+              "playerId": "377274"
+            },
+            {
+              "playerId": "48886"
+            },
+            {
+              "playerId": "130839"
+            },
+            {
+              "playerId": "49698"
+            },
+            {
+              "playerId": "51164"
+            }
+          ],
+          "bench": [
+            {
+              "playerId": "72760"
+            },
+            {
+              "playerId": "42007"
+            },
+            {
+              "playerId": "42302"
+            },
+            {
+              "playerId": "52586"
+            },
+            {
+              "playerId": "52968"
+            },
+            {
+              "playerId": "69852"
+            },
+            {
+              "playerId": "43990"
+            },
+            {
+              "playerId": "58346"
+            },
+            {
+              "playerId": "62230"
+            }
+          ],
+          "coach": "بلعريبي سعيد"
         }
       },
-      "detailFetchedAt": null,
+      "detailFetchedAt": "2026-12-12T20:44:59+01:00",
       "lastDetailCheck": null,
       "closedDoors": false
     },
@@ -4087,7 +4440,7 @@
     {
       "id": "226497",
       "round": 13,
-      "kickoff": null,
+      "kickoff": "2027-12-26T15:00:00+01:00",
       "venue": "Stade Belkacem Belaid, Mila",
       "home": "733",
       "away": "997",
@@ -4578,15 +4931,15 @@
     {
       "position": 1,
       "clubId": "1036",
-      "played": 9,
-      "wins": 7,
+      "played": 10,
+      "wins": 8,
       "draws": 2,
       "losses": 0,
-      "goalsFor": 21,
+      "goalsFor": 26,
       "goalsAgainst": 1,
-      "goalDifference": 20,
-      "points": 23,
-      "adjustedPoints": 23,
+      "goalDifference": 25,
+      "points": 26,
+      "adjustedPoints": 26,
       "pointsPenalty": 0,
       "official": true,
       "officialDeduction": false
@@ -4594,15 +4947,15 @@
     {
       "position": 2,
       "clubId": "736",
-      "played": 9,
-      "wins": 5,
+      "played": 10,
+      "wins": 6,
       "draws": 4,
       "losses": 0,
-      "goalsFor": 15,
+      "goalsFor": 16,
       "goalsAgainst": 4,
-      "goalDifference": 11,
-      "points": 19,
-      "adjustedPoints": 19,
+      "goalDifference": 12,
+      "points": 22,
+      "adjustedPoints": 22,
       "pointsPenalty": 0,
       "official": true,
       "officialDeduction": false
@@ -4610,15 +4963,15 @@
     {
       "position": 3,
       "clubId": "733",
-      "played": 9,
-      "wins": 6,
+      "played": 10,
+      "wins": 7,
       "draws": 1,
       "losses": 2,
-      "goalsFor": 17,
-      "goalsAgainst": 8,
-      "goalDifference": 9,
-      "points": 19,
-      "adjustedPoints": 19,
+      "goalsFor": 20,
+      "goalsAgainst": 10,
+      "goalDifference": 10,
+      "points": 22,
+      "adjustedPoints": 22,
       "pointsPenalty": 0,
       "official": true,
       "officialDeduction": false
@@ -4626,13 +4979,13 @@
     {
       "position": 4,
       "clubId": "891",
-      "played": 9,
+      "played": 10,
       "wins": 5,
       "draws": 3,
-      "losses": 1,
+      "losses": 2,
       "goalsFor": 13,
-      "goalsAgainst": 6,
-      "goalDifference": 7,
+      "goalsAgainst": 7,
+      "goalDifference": 6,
       "points": 18,
       "adjustedPoints": 18,
       "pointsPenalty": 0,
@@ -4641,13 +4994,13 @@
     },
     {
       "position": 5,
-      "clubId": "884",
-      "played": 9,
-      "wins": 5,
-      "draws": 2,
-      "losses": 2,
-      "goalsFor": 14,
-      "goalsAgainst": 10,
+      "clubId": "731",
+      "played": 10,
+      "wins": 4,
+      "draws": 5,
+      "losses": 1,
+      "goalsFor": 12,
+      "goalsAgainst": 8,
       "goalDifference": 4,
       "points": 17,
       "adjustedPoints": 17,
@@ -4657,30 +5010,30 @@
     },
     {
       "position": 6,
-      "clubId": "731",
-      "played": 9,
-      "wins": 4,
-      "draws": 4,
-      "losses": 1,
-      "goalsFor": 11,
-      "goalsAgainst": 7,
-      "goalDifference": 4,
-      "points": 16,
-      "adjustedPoints": 16,
+      "clubId": "884",
+      "played": 10,
+      "wins": 5,
+      "draws": 2,
+      "losses": 3,
+      "goalsFor": 14,
+      "goalsAgainst": 13,
+      "goalDifference": 1,
+      "points": 17,
+      "adjustedPoints": 17,
       "pointsPenalty": 0,
       "official": true,
       "officialDeduction": false
     },
     {
       "position": 7,
-      "clubId": "732",
-      "played": 9,
+      "clubId": "823",
+      "played": 10,
       "wins": 4,
       "draws": 2,
-      "losses": 3,
-      "goalsFor": 8,
-      "goalsAgainst": 6,
-      "goalDifference": 2,
+      "losses": 4,
+      "goalsFor": 9,
+      "goalsAgainst": 8,
+      "goalDifference": 1,
       "points": 14,
       "adjustedPoints": 14,
       "pointsPenalty": 0,
@@ -4689,29 +5042,45 @@
     },
     {
       "position": 8,
-      "clubId": "729",
-      "played": 9,
-      "wins": 3,
+      "clubId": "732",
+      "played": 10,
+      "wins": 4,
       "draws": 2,
       "losses": 4,
-      "goalsFor": 11,
-      "goalsAgainst": 11,
-      "goalDifference": 0,
-      "points": 11,
-      "adjustedPoints": 11,
+      "goalsFor": 10,
+      "goalsAgainst": 9,
+      "goalDifference": 1,
+      "points": 14,
+      "adjustedPoints": 14,
       "pointsPenalty": 0,
       "official": true,
       "officialDeduction": false
     },
     {
       "position": 9,
-      "clubId": "823",
-      "played": 9,
+      "clubId": "728",
+      "played": 10,
+      "wins": 4,
+      "draws": 1,
+      "losses": 5,
+      "goalsFor": 13,
+      "goalsAgainst": 18,
+      "goalDifference": -5,
+      "points": 13,
+      "adjustedPoints": 13,
+      "pointsPenalty": 0,
+      "official": true,
+      "officialDeduction": false
+    },
+    {
+      "position": 10,
+      "clubId": "729",
+      "played": 10,
       "wins": 3,
       "draws": 2,
-      "losses": 4,
-      "goalsFor": 7,
-      "goalsAgainst": 8,
+      "losses": 5,
+      "goalsFor": 12,
+      "goalsAgainst": 13,
       "goalDifference": -1,
       "points": 11,
       "adjustedPoints": 11,
@@ -4720,31 +5089,31 @@
       "officialDeduction": false
     },
     {
-      "position": 10,
-      "clubId": "728",
-      "played": 9,
+      "position": 11,
+      "clubId": "997",
+      "played": 10,
       "wins": 3,
-      "draws": 1,
+      "draws": 2,
       "losses": 5,
-      "goalsFor": 11,
+      "goalsFor": 8,
       "goalsAgainst": 17,
-      "goalDifference": -6,
-      "points": 10,
-      "adjustedPoints": 10,
+      "goalDifference": -9,
+      "points": 11,
+      "adjustedPoints": 11,
       "pointsPenalty": 0,
       "official": true,
       "officialDeduction": false
     },
     {
-      "position": 11,
+      "position": 12,
       "clubId": "849",
-      "played": 9,
+      "played": 10,
       "wins": 2,
       "draws": 3,
-      "losses": 4,
+      "losses": 5,
       "goalsFor": 11,
-      "goalsAgainst": 11,
-      "goalDifference": 0,
+      "goalsAgainst": 12,
+      "goalDifference": -1,
       "points": 9,
       "adjustedPoints": 9,
       "pointsPenalty": 0,
@@ -4752,31 +5121,15 @@
       "officialDeduction": false
     },
     {
-      "position": 12,
-      "clubId": "997",
-      "played": 9,
-      "wins": 2,
-      "draws": 2,
-      "losses": 5,
-      "goalsFor": 7,
-      "goalsAgainst": 17,
-      "goalDifference": -10,
-      "points": 8,
-      "adjustedPoints": 8,
-      "pointsPenalty": 0,
-      "official": true,
-      "officialDeduction": false
-    },
-    {
       "position": 13,
       "clubId": "727",
-      "played": 9,
+      "played": 10,
       "wins": 2,
       "draws": 2,
-      "losses": 5,
+      "losses": 6,
       "goalsFor": 11,
-      "goalsAgainst": 17,
-      "goalDifference": -6,
+      "goalsAgainst": 19,
+      "goalDifference": -8,
       "points": 8,
       "adjustedPoints": 8,
       "pointsPenalty": 0,
@@ -4785,14 +5138,30 @@
     },
     {
       "position": 14,
+      "clubId": "937",
+      "played": 10,
+      "wins": 2,
+      "draws": 2,
+      "losses": 6,
+      "goalsFor": 9,
+      "goalsAgainst": 17,
+      "goalDifference": -8,
+      "points": 8,
+      "adjustedPoints": 8,
+      "pointsPenalty": 0,
+      "official": true,
+      "officialDeduction": false
+    },
+    {
+      "position": 15,
       "clubId": "734",
-      "played": 9,
+      "played": 10,
       "wins": 2,
       "draws": 0,
-      "losses": 7,
+      "losses": 8,
       "goalsFor": 10,
-      "goalsAgainst": 17,
-      "goalDifference": -7,
+      "goalsAgainst": 22,
+      "goalDifference": -12,
       "points": 6,
       "adjustedPoints": 6,
       "pointsPenalty": 0,
@@ -4800,33 +5169,17 @@
       "officialDeduction": false
     },
     {
-      "position": 15,
-      "clubId": "937",
-      "played": 9,
-      "wins": 1,
-      "draws": 2,
-      "losses": 6,
-      "goalsFor": 6,
-      "goalsAgainst": 17,
-      "goalDifference": -11,
-      "points": 5,
-      "adjustedPoints": 5,
-      "pointsPenalty": 0,
-      "official": true,
-      "officialDeduction": false
-    },
-    {
       "position": 16,
       "clubId": "651",
-      "played": 9,
+      "played": 10,
       "wins": 1,
-      "draws": 2,
+      "draws": 3,
       "losses": 6,
-      "goalsFor": 6,
-      "goalsAgainst": 22,
+      "goalsFor": 7,
+      "goalsAgainst": 23,
       "goalDifference": -16,
-      "points": 5,
-      "adjustedPoints": 1,
+      "points": 6,
+      "adjustedPoints": 2,
       "pointsPenalty": 4,
       "official": true,
       "officialDeduction": true
@@ -4837,7 +5190,7 @@
       "playerId": null,
       "clubId": "733",
       "shirt": null,
-      "goals": 17,
+      "goals": 20,
       "matches": null,
       "name": {
         "ar": "ضربات الجزاء",
@@ -4913,14 +5266,14 @@
     },
     {
       "playerId": null,
-      "clubId": "891",
+      "clubId": "728",
       "shirt": null,
       "goals": 13,
       "matches": null,
       "name": {
-        "ar": "عرض الكل",
-        "latin": "عرض الكل",
-        "en": "عرض الكل"
+        "ar": "ضربات الجزاء",
+        "latin": "ضربات الجزاء",
+        "en": "ضربات الجزاء"
       },
       "rank": 7
     },
@@ -4931,17 +5284,17 @@
       "goals": 13,
       "matches": null,
       "name": {
-        "ar": "ضربات الجزاء",
-        "latin": "ضربات الجزاء",
-        "en": "ضربات الجزاء"
+        "ar": "عرض الكل",
+        "latin": "عرض الكل",
+        "en": "عرض الكل"
       },
       "rank": 8
     },
     {
       "playerId": null,
-      "clubId": "1036",
+      "clubId": "891",
       "shirt": null,
-      "goals": 11,
+      "goals": 13,
       "matches": null,
       "name": {
         "ar": "ضربات الجزاء",
@@ -4957,22 +5310,22 @@
       "goals": 11,
       "matches": null,
       "name": {
-        "ar": "عرض الكل",
-        "latin": "عرض الكل",
-        "en": "عرض الكل"
+        "ar": "ضربات الجزاء",
+        "latin": "ضربات الجزاء",
+        "en": "ضربات الجزاء"
       },
       "rank": 10
     },
     {
       "playerId": null,
-      "clubId": "728",
+      "clubId": "1036",
       "shirt": null,
       "goals": 11,
       "matches": null,
       "name": {
-        "ar": "ضربات الجزاء",
-        "latin": "ضربات الجزاء",
-        "en": "ضربات الجزاء"
+        "ar": "عرض الكل",
+        "latin": "عرض الكل",
+        "en": "عرض الكل"
       },
       "rank": 11
     },
@@ -5043,6 +5396,32 @@
     },
     {
       "playerId": null,
+      "clubId": "732",
+      "shirt": null,
+      "goals": 10,
+      "matches": null,
+      "name": {
+        "ar": "عرض الكل",
+        "latin": "عرض الكل",
+        "en": "عرض الكل"
+      },
+      "rank": 17
+    },
+    {
+      "rank": 18,
+      "playerId": "49698",
+      "clubId": "733",
+      "shirt": 17,
+      "goals": 8,
+      "matches": 4,
+      "name": {
+        "ar": "رملي ناجي",
+        "latin": "Nadji Ramli",
+        "en": "Nadji Ramli"
+      }
+    },
+    {
+      "playerId": null,
       "clubId": "727",
       "shirt": null,
       "goals": 8,
@@ -5051,53 +5430,27 @@
         "ar": "ضربات الجزاء",
         "latin": "ضربات الجزاء",
         "en": "ضربات الجزاء"
-      },
-      "rank": 17
-    },
-    {
-      "playerId": null,
-      "clubId": "727",
-      "shirt": null,
-      "goals": 8,
-      "matches": null,
-      "name": {
-        "ar": "عرض الكل",
-        "latin": "عرض الكل",
-        "en": "عرض الكل"
-      },
-      "rank": 18
-    },
-    {
-      "playerId": null,
-      "clubId": "732",
-      "shirt": null,
-      "goals": 8,
-      "matches": null,
-      "name": {
-        "ar": "عرض الكل",
-        "latin": "عرض الكل",
-        "en": "عرض الكل"
       },
       "rank": 19
     },
     {
       "playerId": null,
-      "clubId": "732",
+      "clubId": "727",
       "shirt": null,
       "goals": 8,
       "matches": null,
       "name": {
-        "ar": "ضربات الجزاء",
-        "latin": "ضربات الجزاء",
-        "en": "ضربات الجزاء"
+        "ar": "عرض الكل",
+        "latin": "عرض الكل",
+        "en": "عرض الكل"
       },
       "rank": 20
     },
     {
       "playerId": null,
-      "clubId": "823",
+      "clubId": "732",
       "shirt": null,
-      "goals": 7,
+      "goals": 8,
       "matches": null,
       "name": {
         "ar": "ضربات الجزاء",
@@ -5113,15 +5466,15 @@
       "goals": 7,
       "matches": null,
       "name": {
-        "ar": "عرض الكل",
-        "latin": "عرض الكل",
-        "en": "عرض الكل"
+        "ar": "ضربات الجزاء",
+        "latin": "ضربات الجزاء",
+        "en": "ضربات الجزاء"
       },
       "rank": 22
     },
     {
       "playerId": null,
-      "clubId": "997",
+      "clubId": "823",
       "shirt": null,
       "goals": 7,
       "matches": null,
@@ -5139,24 +5492,24 @@
       "goals": 7,
       "matches": null,
       "name": {
-        "ar": "ضربات الجزاء",
-        "latin": "ضربات الجزاء",
-        "en": "ضربات الجزاء"
+        "ar": "عرض الكل",
+        "latin": "عرض الكل",
+        "en": "عرض الكل"
       },
       "rank": 24
     },
     {
-      "rank": 25,
-      "playerId": "49698",
-      "clubId": "733",
-      "shirt": 17,
-      "goals": 6,
-      "matches": 4,
+      "playerId": null,
+      "clubId": "997",
+      "shirt": null,
+      "goals": 7,
+      "matches": null,
       "name": {
-        "ar": "رملي ناجي",
-        "latin": "Nadji Ramli",
-        "en": "Nadji Ramli"
-      }
+        "ar": "ضربات الجزاء",
+        "latin": "ضربات الجزاء",
+        "en": "ضربات الجزاء"
+      },
+      "rank": 25
     },
     {
       "rank": 26,
@@ -5185,6 +5538,32 @@
       }
     },
     {
+      "rank": 28,
+      "playerId": null,
+      "clubId": "732",
+      "shirt": 10,
+      "goals": 5,
+      "matches": 4,
+      "name": {
+        "ar": "غالمي عثمان",
+        "latin": "Othman Ghalmi",
+        "en": "Othman Ghalmi"
+      }
+    },
+    {
+      "rank": 29,
+      "playerId": null,
+      "clubId": "728",
+      "shirt": 26,
+      "goals": 4,
+      "matches": 2,
+      "name": {
+        "ar": "عايب أرسلان شكيب",
+        "latin": "Areselane Chakib Layeb",
+        "en": "Areselane Chakib Layeb"
+      }
+    },
+    {
       "playerId": null,
       "clubId": "849",
       "shirt": null,
@@ -5195,7 +5574,7 @@
         "latin": "ضربات الجزاء",
         "en": "ضربات الجزاء"
       },
-      "rank": 28
+      "rank": 30
     },
     {
       "playerId": null,
@@ -5208,10 +5587,10 @@
         "latin": "عرض الكل",
         "en": "عرض الكل"
       },
-      "rank": 29
+      "rank": 31
     },
     {
-      "rank": 30,
+      "rank": 32,
       "playerId": null,
       "clubId": "651",
       "shirt": 27,
@@ -5224,29 +5603,16 @@
       }
     },
     {
-      "rank": 31,
+      "rank": 33,
       "playerId": null,
       "clubId": "728",
-      "shirt": 26,
+      "shirt": 7,
       "goals": 3,
-      "matches": 2,
+      "matches": 3,
       "name": {
-        "ar": "عايب أرسلان شكيب",
-        "latin": "Areselane Chakib Layeb",
-        "en": "Areselane Chakib Layeb"
-      }
-    },
-    {
-      "rank": 32,
-      "playerId": null,
-      "clubId": "732",
-      "shirt": 10,
-      "goals": 3,
-      "matches": 4,
-      "name": {
-        "ar": "غالمي عثمان",
-        "latin": "Othman Ghalmi",
-        "en": "Othman Ghalmi"
+        "ar": "رابحي سيف الدين",
+        "latin": "Seif Eddine Rabhi",
+        "en": "Seif Eddine Rabhi"
       }
     },
     {
@@ -5260,10 +5626,10 @@
         "latin": "بن لمخربش أحمد",
         "en": "بن لمخربش أحمد"
       },
-      "rank": 33
+      "rank": 34
     },
     {
-      "rank": 34,
+      "rank": 35,
       "playerId": null,
       "clubId": "891",
       "shirt": 14,
@@ -5286,7 +5652,7 @@
         "latin": "Mohammed Bouleghalegh",
         "en": "Mohammed Bouleghalegh"
       },
-      "rank": 35
+      "rank": 36
     },
     {
       "playerId": null,
@@ -5299,7 +5665,7 @@
         "latin": "Hassene Kriter",
         "en": "Hassene Kriter"
       },
-      "rank": 36
+      "rank": 37
     },
     {
       "playerId": null,
@@ -5312,7 +5678,7 @@
         "latin": "Amine Atchoum",
         "en": "Amine Atchoum"
       },
-      "rank": 37
+      "rank": 38
     },
     {
       "playerId": "51164",
@@ -5325,7 +5691,20 @@
         "latin": "Rabah Dekhmouche",
         "en": "Rabah Dekhmouche"
       },
-      "rank": 38
+      "rank": 39
+    },
+    {
+      "playerId": "377274",
+      "clubId": "733",
+      "shirt": 10,
+      "goals": 3,
+      "matches": null,
+      "name": {
+        "ar": "عقبي بن حدوش حسن",
+        "latin": "Hassen Ogbi Benhadouche",
+        "en": "Hassen Ogbi Benhadouche"
+      },
+      "rank": 40
     },
     {
       "playerId": null,
@@ -5338,7 +5717,7 @@
         "latin": "Mossaab Raid Elouma Garah",
         "en": "Mossaab Raid Elouma Garah"
       },
-      "rank": 39
+      "rank": 41
     },
     {
       "playerId": null,
@@ -5351,7 +5730,7 @@
         "latin": "Madani Ouassim Ghedabnia",
         "en": "Madani Ouassim Ghedabnia"
       },
-      "rank": 40
+      "rank": 42
     },
     {
       "playerId": null,
@@ -5364,7 +5743,7 @@
         "latin": "Massinissa Ould Taleb",
         "en": "Massinissa Ould Taleb"
       },
-      "rank": 41
+      "rank": 43
     },
     {
       "playerId": null,
@@ -5377,10 +5756,10 @@
         "latin": "Foued Bouaita",
         "en": "Foued Bouaita"
       },
-      "rank": 42
+      "rank": 44
     },
     {
-      "rank": 43,
+      "rank": 45,
       "playerId": null,
       "clubId": "651",
       "shirt": 25,
@@ -5393,7 +5772,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 46,
       "playerId": null,
       "clubId": "734",
       "shirt": 27,
@@ -5406,7 +5785,7 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 47,
       "playerId": null,
       "clubId": "997",
       "shirt": 9,
@@ -5419,7 +5798,7 @@
       }
     },
     {
-      "rank": 46,
+      "rank": 48,
       "playerId": null,
       "clubId": "1036",
       "shirt": 21,
@@ -5432,7 +5811,7 @@
       }
     },
     {
-      "rank": 47,
+      "rank": 49,
       "playerId": null,
       "clubId": "1036",
       "shirt": 24,
@@ -5445,20 +5824,7 @@
       }
     },
     {
-      "rank": 48,
-      "playerId": null,
-      "clubId": "728",
-      "shirt": 7,
-      "goals": 2,
-      "matches": 3,
-      "name": {
-        "ar": "رابحي سيف الدين",
-        "latin": "Seif Eddine Rabhi",
-        "en": "Seif Eddine Rabhi"
-      }
-    },
-    {
-      "rank": 49,
+      "rank": 50,
       "playerId": null,
       "clubId": "731",
       "shirt": 6,
@@ -5471,7 +5837,7 @@
       }
     },
     {
-      "rank": 50,
+      "rank": 51,
       "playerId": "43990",
       "clubId": "733",
       "shirt": 18,
@@ -5484,7 +5850,7 @@
       }
     },
     {
-      "rank": 51,
+      "rank": 52,
       "playerId": "40725",
       "clubId": "733",
       "shirt": 9,
@@ -5497,7 +5863,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": null,
       "clubId": "891",
       "shirt": 9,
@@ -5510,7 +5876,7 @@
       }
     },
     {
-      "rank": 53,
+      "rank": 54,
       "playerId": null,
       "clubId": "732",
       "shirt": 21,
@@ -5523,7 +5889,7 @@
       }
     },
     {
-      "rank": 54,
+      "rank": 55,
       "playerId": null,
       "clubId": "736",
       "shirt": 15,
@@ -5546,7 +5912,7 @@
         "latin": "Abdessamed Meloussi",
         "en": "Abdessamed Meloussi"
       },
-      "rank": 55
+      "rank": 56
     },
     {
       "playerId": null,
@@ -5559,20 +5925,20 @@
         "latin": "Abdeldjalil Djemal",
         "en": "Abdeldjalil Djemal"
       },
-      "rank": 56
+      "rank": 57
     },
     {
-      "playerId": "377274",
-      "clubId": "733",
-      "shirt": 10,
+      "playerId": null,
+      "clubId": "729",
+      "shirt": 27,
       "goals": 2,
       "matches": null,
       "name": {
-        "ar": "عقبي بن حدوش حسن",
-        "latin": "Hassen Ogbi Benhadouche",
-        "en": "Hassen Ogbi Benhadouche"
+        "ar": "RAID MEKIMAH",
+        "latin": "Raid Mekimah",
+        "en": "Raid Mekimah"
       },
-      "rank": 57
+      "rank": 58
     },
     {
       "playerId": null,
@@ -5585,7 +5951,20 @@
         "latin": "Taha Mouadh Mouffok",
         "en": "Taha Mouadh Mouffok"
       },
-      "rank": 58
+      "rank": 59
+    },
+    {
+      "playerId": null,
+      "clubId": "823",
+      "shirt": 8,
+      "goals": 2,
+      "matches": null,
+      "name": {
+        "ar": "OUSSAMA BOULAABA",
+        "latin": "Oussama Boulaaba",
+        "en": "Oussama Boulaaba"
+      },
+      "rank": 60
     },
     {
       "playerId": null,
@@ -5598,7 +5977,7 @@
         "latin": "Akram Anes Ouaddah",
         "en": "Akram Anes Ouaddah"
       },
-      "rank": 59
+      "rank": 61
     },
     {
       "playerId": null,
@@ -5611,10 +5990,23 @@
         "latin": "Lembarek Atrous",
         "en": "Lembarek Atrous"
       },
-      "rank": 60
+      "rank": 62
     },
     {
-      "rank": 61,
+      "playerId": null,
+      "clubId": "997",
+      "shirt": 18,
+      "goals": 2,
+      "matches": null,
+      "name": {
+        "ar": "MOHAMMED BOUTEBIBA",
+        "latin": "Mohammed Boutebiba",
+        "en": "Mohammed Boutebiba"
+      },
+      "rank": 63
+    },
+    {
+      "rank": 64,
       "playerId": null,
       "clubId": "728",
       "shirt": 23,
@@ -5627,7 +6019,7 @@
       }
     },
     {
-      "rank": 62,
+      "rank": 65,
       "playerId": null,
       "clubId": "729",
       "shirt": 5,
@@ -5640,7 +6032,7 @@
       }
     },
     {
-      "rank": 63,
+      "rank": 66,
       "playerId": null,
       "clubId": "891",
       "shirt": 11,
@@ -5653,7 +6045,7 @@
       }
     },
     {
-      "rank": 64,
+      "rank": 67,
       "playerId": null,
       "clubId": "937",
       "shirt": 25,
@@ -5666,7 +6058,7 @@
       }
     },
     {
-      "rank": 65,
+      "rank": 68,
       "playerId": null,
       "clubId": "997",
       "shirt": 21,
@@ -5679,7 +6071,7 @@
       }
     },
     {
-      "rank": 66,
+      "rank": 69,
       "playerId": null,
       "clubId": "1036",
       "shirt": 25,
@@ -5692,7 +6084,7 @@
       }
     },
     {
-      "rank": 67,
+      "rank": 70,
       "playerId": null,
       "clubId": "727",
       "shirt": 26,
@@ -5705,7 +6097,7 @@
       }
     },
     {
-      "rank": 68,
+      "rank": 71,
       "playerId": null,
       "clubId": "729",
       "shirt": 10,
@@ -5718,7 +6110,7 @@
       }
     },
     {
-      "rank": 69,
+      "rank": 72,
       "playerId": null,
       "clubId": "734",
       "shirt": 17,
@@ -5731,7 +6123,7 @@
       }
     },
     {
-      "rank": 70,
+      "rank": 73,
       "playerId": null,
       "clubId": "884",
       "shirt": 17,
@@ -5744,7 +6136,7 @@
       }
     },
     {
-      "rank": 71,
+      "rank": 74,
       "playerId": null,
       "clubId": "884",
       "shirt": 5,
@@ -5757,7 +6149,7 @@
       }
     },
     {
-      "rank": 72,
+      "rank": 75,
       "playerId": null,
       "clubId": "891",
       "shirt": 17,
@@ -5770,7 +6162,7 @@
       }
     },
     {
-      "rank": 73,
+      "rank": 76,
       "playerId": null,
       "clubId": "732",
       "shirt": 11,
@@ -5783,7 +6175,7 @@
       }
     },
     {
-      "rank": 74,
+      "rank": 77,
       "playerId": null,
       "clubId": "823",
       "shirt": 18,
@@ -5796,7 +6188,7 @@
       }
     },
     {
-      "rank": 75,
+      "rank": 78,
       "playerId": null,
       "clubId": "823",
       "shirt": 28,
@@ -5819,7 +6211,20 @@
         "latin": "Moussa Kibouche",
         "en": "Moussa Kibouche"
       },
-      "rank": 76
+      "rank": 79
+    },
+    {
+      "playerId": null,
+      "clubId": "651",
+      "shirt": 7,
+      "goals": 1,
+      "matches": null,
+      "name": {
+        "ar": "KHOUNI DHIA EDDINE",
+        "latin": "Khouni Dhia Eddine",
+        "en": "Khouni Dhia Eddine"
+      },
+      "rank": 80
     },
     {
       "playerId": null,
@@ -5832,7 +6237,7 @@
         "latin": "Abderraouf Ghediri",
         "en": "Abderraouf Ghediri"
       },
-      "rank": 77
+      "rank": 81
     },
     {
       "playerId": null,
@@ -5845,7 +6250,7 @@
         "latin": "Chouaib Guettala",
         "en": "Chouaib Guettala"
       },
-      "rank": 78
+      "rank": 82
     },
     {
       "playerId": null,
@@ -5858,7 +6263,7 @@
         "latin": "Oussama Riah",
         "en": "Oussama Riah"
       },
-      "rank": 79
+      "rank": 83
     },
     {
       "playerId": null,
@@ -5871,7 +6276,7 @@
         "latin": "Adel Tafer",
         "en": "Adel Tafer"
       },
-      "rank": 80
+      "rank": 84
     },
     {
       "playerId": null,
@@ -5884,7 +6289,7 @@
         "latin": "Moncef Benhachani",
         "en": "Moncef Benhachani"
       },
-      "rank": 81
+      "rank": 85
     },
     {
       "playerId": null,
@@ -5897,7 +6302,7 @@
         "latin": "Mahdi Amine Hamdaoui",
         "en": "Mahdi Amine Hamdaoui"
       },
-      "rank": 82
+      "rank": 86
     },
     {
       "playerId": null,
@@ -5910,7 +6315,7 @@
         "latin": "Fatih Abdelhai",
         "en": "Fatih Abdelhai"
       },
-      "rank": 83
+      "rank": 87
     },
     {
       "playerId": null,
@@ -5923,7 +6328,7 @@
         "latin": "Mohammed Bouchekara",
         "en": "Mohammed Bouchekara"
       },
-      "rank": 84
+      "rank": 88
     },
     {
       "playerId": null,
@@ -5936,20 +6341,7 @@
         "latin": "Abdelwadoud Gherraz",
         "en": "Abdelwadoud Gherraz"
       },
-      "rank": 85
-    },
-    {
-      "playerId": null,
-      "clubId": "729",
-      "shirt": 27,
-      "goals": 1,
-      "matches": null,
-      "name": {
-        "ar": "RAID MEKIMAH",
-        "latin": "Raid Mekimah",
-        "en": "Raid Mekimah"
-      },
-      "rank": 86
+      "rank": 89
     },
     {
       "playerId": null,
@@ -5962,7 +6354,7 @@
         "latin": "Gherraz Abdelwadoud",
         "en": "Gherraz Abdelwadoud"
       },
-      "rank": 87
+      "rank": 90
     },
     {
       "playerId": null,
@@ -5975,7 +6367,7 @@
         "latin": "Oussama Gadouchi",
         "en": "Oussama Gadouchi"
       },
-      "rank": 88
+      "rank": 91
     },
     {
       "playerId": null,
@@ -5988,7 +6380,7 @@
         "latin": "Anes Abderrahim Khellaf",
         "en": "Anes Abderrahim Khellaf"
       },
-      "rank": 89
+      "rank": 92
     },
     {
       "playerId": null,
@@ -6001,7 +6393,7 @@
         "latin": "Nour El Islam Hadjoudj",
         "en": "Nour El Islam Hadjoudj"
       },
-      "rank": 90
+      "rank": 93
     },
     {
       "playerId": null,
@@ -6014,7 +6406,20 @@
         "latin": "Brahim Aissaoui",
         "en": "Brahim Aissaoui"
       },
-      "rank": 91
+      "rank": 94
+    },
+    {
+      "playerId": null,
+      "clubId": "731",
+      "shirt": 9,
+      "goals": 1,
+      "matches": null,
+      "name": {
+        "ar": "MESSAI RACHED",
+        "latin": "Messai Rached",
+        "en": "Messai Rached"
+      },
+      "rank": 95
     },
     {
       "playerId": null,
@@ -6027,7 +6432,7 @@
         "latin": "Oussama Touahri",
         "en": "Oussama Touahri"
       },
-      "rank": 92
+      "rank": 96
     },
     {
       "playerId": null,
@@ -6040,7 +6445,7 @@
         "latin": "Khalid Boudraa",
         "en": "Khalid Boudraa"
       },
-      "rank": 93
+      "rank": 97
     },
     {
       "playerId": null,
@@ -6053,7 +6458,7 @@
         "latin": "Malik Segani",
         "en": "Malik Segani"
       },
-      "rank": 94
+      "rank": 98
     },
     {
       "playerId": "51990",
@@ -6066,7 +6471,7 @@
         "latin": "Salah Eddine Khabia",
         "en": "Salah Eddine Khabia"
       },
-      "rank": 95
+      "rank": 99
     },
     {
       "playerId": "47553",
@@ -6079,7 +6484,7 @@
         "latin": "Borhane Boudaba",
         "en": "Borhane Boudaba"
       },
-      "rank": 96
+      "rank": 100
     },
     {
       "playerId": null,
@@ -6092,7 +6497,7 @@
         "latin": "Mouad Alioua",
         "en": "Mouad Alioua"
       },
-      "rank": 97
+      "rank": 101
     },
     {
       "playerId": null,
@@ -6105,7 +6510,7 @@
         "latin": "Ayoub Aouab",
         "en": "Ayoub Aouab"
       },
-      "rank": 98
+      "rank": 102
     },
     {
       "playerId": null,
@@ -6118,20 +6523,20 @@
         "latin": "Abdelkader Bennafla Bekkouche",
         "en": "Abdelkader Bennafla Bekkouche"
       },
-      "rank": 99
+      "rank": 103
     },
     {
       "playerId": null,
-      "clubId": "823",
-      "shirt": 8,
+      "clubId": "736",
+      "shirt": 24,
       "goals": 1,
       "matches": null,
       "name": {
-        "ar": "OUSSAMA BOULAABA",
-        "latin": "Oussama Boulaaba",
-        "en": "Oussama Boulaaba"
+        "ar": "HADDAM KHEIREDDINE",
+        "latin": "Haddam Kheireddine",
+        "en": "Haddam Kheireddine"
       },
-      "rank": 100
+      "rank": 104
     },
     {
       "playerId": null,
@@ -6144,7 +6549,7 @@
         "latin": "Seif Eddine Bounaas",
         "en": "Seif Eddine Bounaas"
       },
-      "rank": 101
+      "rank": 105
     },
     {
       "playerId": null,
@@ -6157,7 +6562,7 @@
         "latin": "Youcef Boukous",
         "en": "Youcef Boukous"
       },
-      "rank": 102
+      "rank": 106
     },
     {
       "playerId": null,
@@ -6170,7 +6575,7 @@
         "latin": "Mohammed Amine Belaouira",
         "en": "Mohammed Amine Belaouira"
       },
-      "rank": 103
+      "rank": 107
     },
     {
       "playerId": null,
@@ -6183,7 +6588,20 @@
         "latin": "Redha Mohamed El Hadi Bounaib",
         "en": "Redha Mohamed El Hadi Bounaib"
       },
-      "rank": 104
+      "rank": 108
+    },
+    {
+      "playerId": null,
+      "clubId": "823",
+      "shirt": 2,
+      "goals": 1,
+      "matches": null,
+      "name": {
+        "ar": "AGUAGUENA OUSSAMA",
+        "latin": "Aguaguena Oussama",
+        "en": "Aguaguena Oussama"
+      },
+      "rank": 109
     },
     {
       "playerId": null,
@@ -6196,7 +6614,7 @@
         "latin": "Ilyes Neghra",
         "en": "Ilyes Neghra"
       },
-      "rank": 105
+      "rank": 110
     },
     {
       "playerId": null,
@@ -6209,7 +6627,7 @@
         "latin": "Mohamed Chakib Smaine",
         "en": "Mohamed Chakib Smaine"
       },
-      "rank": 106
+      "rank": 111
     },
     {
       "playerId": null,
@@ -6222,7 +6640,7 @@
         "latin": "Mousaab Bouzeghaia",
         "en": "Mousaab Bouzeghaia"
       },
-      "rank": 107
+      "rank": 112
     },
     {
       "playerId": null,
@@ -6235,7 +6653,7 @@
         "latin": "Kheireddin Boutarfa",
         "en": "Kheireddin Boutarfa"
       },
-      "rank": 108
+      "rank": 113
     },
     {
       "playerId": null,
@@ -6248,7 +6666,7 @@
         "latin": "Mohamed Aimen Akziz",
         "en": "Mohamed Aimen Akziz"
       },
-      "rank": 109
+      "rank": 114
     },
     {
       "playerId": null,
@@ -6261,7 +6679,7 @@
         "latin": "Moslah Khannoussi",
         "en": "Moslah Khannoussi"
       },
-      "rank": 110
+      "rank": 115
     },
     {
       "playerId": null,
@@ -6274,7 +6692,7 @@
         "latin": "Mohamed Salah Hamidani",
         "en": "Mohamed Salah Hamidani"
       },
-      "rank": 111
+      "rank": 116
     },
     {
       "playerId": null,
@@ -6287,20 +6705,7 @@
         "latin": "Billal Benmokhtar",
         "en": "Billal Benmokhtar"
       },
-      "rank": 112
-    },
-    {
-      "playerId": null,
-      "clubId": "997",
-      "shirt": 18,
-      "goals": 1,
-      "matches": null,
-      "name": {
-        "ar": "MOHAMMED BOUTEBIBA",
-        "latin": "Mohammed Boutebiba",
-        "en": "Mohammed Boutebiba"
-      },
-      "rank": 113
+      "rank": 117
     }
   ],
   "roundResults": [
