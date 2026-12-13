@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastUpdated": "2026-12-13T05:01:38+01:00",
+  "lastUpdated": "2026-12-13T09:35:02+01:00",
   "sourceUrls": {
     "club": "https://www.lirf.dz/ar/club/733",
     "ranking": "https://www.lirf.dz/ar/ranking",
@@ -5279,7 +5279,7 @@
     },
     {
       "playerId": null,
-      "clubId": "891",
+      "clubId": "728",
       "shirt": null,
       "goals": 13,
       "matches": null,
@@ -5297,11 +5297,24 @@
       "goals": 13,
       "matches": null,
       "name": {
+        "ar": "عرض الكل",
+        "latin": "عرض الكل",
+        "en": "عرض الكل"
+      },
+      "rank": 9
+    },
+    {
+      "playerId": null,
+      "clubId": "891",
+      "shirt": null,
+      "goals": 13,
+      "matches": null,
+      "name": {
         "ar": "ضربات الجزاء",
         "latin": "ضربات الجزاء",
         "en": "ضربات الجزاء"
       },
-      "rank": 9
+      "rank": 10
     },
     {
       "playerId": null,
@@ -5314,7 +5327,20 @@
         "latin": "عرض الكل",
         "en": "عرض الكل"
       },
-      "rank": 10
+      "rank": 11
+    },
+    {
+      "playerId": null,
+      "clubId": "729",
+      "shirt": null,
+      "goals": 12,
+      "matches": null,
+      "name": {
+        "ar": "ضربات الجزاء",
+        "latin": "ضربات الجزاء",
+        "en": "ضربات الجزاء"
+      },
+      "rank": 12
     },
     {
       "playerId": null,
@@ -5327,7 +5353,7 @@
         "latin": "ضربات الجزاء",
         "en": "ضربات الجزاء"
       },
-      "rank": 11
+      "rank": 13
     },
     {
       "playerId": null,
@@ -5339,45 +5365,19 @@
         "ar": "ضربات الجزاء",
         "latin": "ضربات الجزاء",
         "en": "ضربات الجزاء"
-      },
-      "rank": 12
-    },
-    {
-      "playerId": null,
-      "clubId": "1036",
-      "shirt": null,
-      "goals": 11,
-      "matches": null,
-      "name": {
-        "ar": "عرض الكل",
-        "latin": "عرض الكل",
-        "en": "عرض الكل"
-      },
-      "rank": 13
-    },
-    {
-      "playerId": null,
-      "clubId": "728",
-      "shirt": null,
-      "goals": 11,
-      "matches": null,
-      "name": {
-        "ar": "عرض الكل",
-        "latin": "عرض الكل",
-        "en": "عرض الكل"
       },
       "rank": 14
     },
     {
       "playerId": null,
-      "clubId": "729",
+      "clubId": "1036",
       "shirt": null,
       "goals": 11,
       "matches": null,
       "name": {
-        "ar": "ضربات الجزاء",
-        "latin": "ضربات الجزاء",
-        "en": "ضربات الجزاء"
+        "ar": "عرض الكل",
+        "latin": "عرض الكل",
+        "en": "عرض الكل"
       },
       "rank": 15
     },
