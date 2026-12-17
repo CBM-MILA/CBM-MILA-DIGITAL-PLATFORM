@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastUpdated": "2026-12-17T14:02:30+01:00",
+  "lastUpdated": "2026-12-17T19:26:11+01:00",
   "sourceUrls": {
     "club": "https://www.lirf.dz/ar/club/733",
     "ranking": "https://www.lirf.dz/ar/ranking",
@@ -5201,14 +5201,14 @@
     },
     {
       "playerId": null,
-      "clubId": "736",
+      "clubId": "733",
       "shirt": null,
-      "goals": 16,
+      "goals": 20,
       "matches": null,
       "name": {
-        "ar": "ضربات الجزاء",
-        "latin": "ضربات الجزاء",
-        "en": "ضربات الجزاء"
+        "ar": "عرض الكل",
+        "latin": "عرض الكل",
+        "en": "عرض الكل"
       },
       "rank": 2
     },
@@ -5219,17 +5219,17 @@
       "goals": 16,
       "matches": null,
       "name": {
-        "ar": "عرض الكل",
-        "latin": "عرض الكل",
-        "en": "عرض الكل"
+        "ar": "ضربات الجزاء",
+        "latin": "ضربات الجزاء",
+        "en": "ضربات الجزاء"
       },
       "rank": 3
     },
     {
       "playerId": null,
-      "clubId": "733",
+      "clubId": "736",
       "shirt": null,
-      "goals": 14,
+      "goals": 16,
       "matches": null,
       "name": {
         "ar": "عرض الكل",
