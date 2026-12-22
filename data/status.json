@@ -937,7 +937,7 @@
       "updatedAt": "2026-12-21T19:58:12+01:00"
     }
   },
-  "lastNoNewsAt": "2026-12-21T19:58:03+01:00",
+  "lastNoNewsAt": "2026-12-22T02:24:21+01:00",
   "queuedNotifications": {
     "events": [],
     "telegram": [
@@ -992,6 +992,31 @@
           ]
         ],
         "_attempts": 1
+      },
+      {
+        "message": "😴 <b>لا جديد حالياً</b> 🙌\n✅ فحصتُ موقع الرابطة الساعة 02:24 ولا توجد أي تغييرات 🔍\n📊 ترتيب شباب ميلة: <b>#3</b> · 25 نقطة 🎯\n⏳ المباراة القادمة: امل عين مليلة ⚔️ شباب ميلة\n   🗓 الثلاثاء 22 ديسمبر 2026 · ⏰ 15:00 — بعد 12 ساعة و35 دقيقة\n🔔 سأخبرك فور حدوث أي تحديث! 🚀",
+        "buttons": [
+          [
+            {
+              "text": "🌐 افتح المنصة",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/"
+            },
+            {
+              "text": "📊 الترتيب",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/table"
+            }
+          ],
+          [
+            {
+              "text": "⚽ المباريات",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/matches"
+            },
+            {
+              "text": "👕 التشكيلة",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/squad"
+            }
+          ]
+        ]
       }
     ]
   }
