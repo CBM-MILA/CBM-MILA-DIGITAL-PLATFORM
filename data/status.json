@@ -1,8 +1,8 @@
 {
-  "state": "ok",
-  "consecutiveFailures": 0,
-  "lastStateChange": "2026-12-20T23:23:31+01:00",
-  "lastError": null,
+  "state": "degraded",
+  "consecutiveFailures": 1,
+  "lastStateChange": "2026-12-23T18:18:14+01:00",
+  "lastError": "https://www.lirf.dz/ ← تعذر الاتصال (ConnectionError)",
   "alertedHashes": [
     "2015e70ea0de0fcb",
     "42b7a6c46bbee227",
@@ -959,7 +959,28 @@
   },
   "lastNoNewsAt": "2026-12-22T09:53:07+01:00",
   "queuedNotifications": {
-    "events": [],
+    "events": [
+      {
+        "kind": "kickoff",
+        "matchId": "226497",
+        "kickoff": "2027-12-26T14:00:00+01:00",
+        "tag": "cbm-ko-226497",
+        "url": "./#/home",
+        "ar": {
+          "title": "📅 موعد مباراة شباب ميلة — الجولة 13",
+          "body": "شباب ميلة ضد شباب الميلية · الموعد: 2027-12-26 14:00"
+        },
+        "fr": {
+          "title": "📅 Horaire du Match — Journée 13",
+          "body": "CBM Mila · Coup d'envoi : 2027-12-26 14:00"
+        },
+        "en": {
+          "title": "📅 Match Schedule — Round 13",
+          "body": "CBM Mila · Kickoff: 2027-12-26 14:00"
+        },
+        "eventKey": "226497:kickoff:2027-12-26T14:00:00+01:00"
+      }
+    ],
     "telegram": [
       {
         "message": "📣 <b>جديد على موقع الرابطة!</b> 🔔\n🕒 2026-12-23 03:19 (توقيت الجزائر)\n\n━━━━━━━━━━━━━━\n\n🥇 <b>الهدّافون</b>\n⚽ ضربات الجزاء (شباب عين كرشة) — <b>14</b> ⬆️ +1\n⚽ ضربات الجزاء (نصر الفجوج) — <b>14</b> ⬆️ +1\n⚽ عرض الكل (اتحاد الفوبور) — <b>12</b> ⬆️ +1\n\n🔥 هيا شباب ميلة! 🔴⚪ تابع التفاصيل من الأزرار 👇",
@@ -1012,6 +1033,31 @@
           ]
         ],
         "_attempts": 1
+      },
+      {
+        "message": "📣 <b>جديد على موقع الرابطة!</b> 🔔\n🕒 2026-12-23 18:18 (توقيت الجزائر)\n\n━━━━━━━━━━━━━━\n\n🔁 <b>تغيّر موعد مباراة الجولة 13!</b> ⚠️\n⚽ شباب ميلة ⚔️ شباب الميلية\n❌ كان: الأحد 26 ديسمبر 2027 · 15:00\n✅ الآن: <b>الأحد 26 ديسمبر 2027 · 14:00</b>\n⏳ بعد 367 يوماً و19 ساعة\n📍 Stade Belkacem Belaid, Mila\n\n🔥 هيا شباب ميلة! 🔴⚪ تابع التفاصيل من الأزرار 👇",
+        "buttons": [
+          [
+            {
+              "text": "🌐 افتح المنصة",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/"
+            },
+            {
+              "text": "📊 الترتيب",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/table"
+            }
+          ],
+          [
+            {
+              "text": "⚽ المباريات",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/matches"
+            },
+            {
+              "text": "👕 التشكيلة",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/squad"
+            }
+          ]
+        ]
       }
     ]
   }
