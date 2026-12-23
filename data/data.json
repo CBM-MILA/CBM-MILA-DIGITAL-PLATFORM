@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastUpdated": "2026-12-23T20:34:04+01:00",
+  "lastUpdated": "2026-12-23T23:57:48+01:00",
   "sourceUrls": {
     "club": "https://www.lirf.dz/ar/club/733",
     "ranking": "https://www.lirf.dz/ar/ranking",
@@ -5855,7 +5855,7 @@
       "playerId": null,
       "clubId": "733",
       "shirt": null,
-      "goals": 23,
+      "goals": 25,
       "matches": null,
       "name": {
         "ar": "ضربات الجزاء",
