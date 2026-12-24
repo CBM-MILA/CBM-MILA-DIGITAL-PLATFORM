@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastUpdated": "2026-12-24T12:29:44+01:00",
+  "lastUpdated": "2026-12-24T19:26:55+01:00",
   "sourceUrls": {
     "club": "https://www.lirf.dz/ar/club/733",
     "ranking": "https://www.lirf.dz/ar/ranking",
@@ -5119,8 +5119,8 @@
     {
       "id": "226506",
       "round": 14,
-      "kickoff": null,
-      "venue": null,
+      "kickoff": "2027-01-02T14:00:00+01:00",
+      "venue": "علاق عبد الرحمان",
       "home": "728",
       "away": "733",
       "status": "scheduled",
