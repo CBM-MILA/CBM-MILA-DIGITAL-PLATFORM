@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastUpdated": "2026-12-23T23:57:48+01:00",
+  "lastUpdated": "2026-12-24T04:16:45+01:00",
   "sourceUrls": {
     "club": "https://www.lirf.dz/ar/club/733",
     "ranking": "https://www.lirf.dz/ar/ranking",
@@ -6022,9 +6022,9 @@
     },
     {
       "playerId": null,
-      "clubId": "731",
+      "clubId": "732",
       "shirt": null,
-      "goals": 13,
+      "goals": 14,
       "matches": null,
       "name": {
         "ar": "عرض الكل",
@@ -6035,7 +6035,7 @@
     },
     {
       "playerId": null,
-      "clubId": "732",
+      "clubId": "731",
       "shirt": null,
       "goals": 13,
       "matches": null,
