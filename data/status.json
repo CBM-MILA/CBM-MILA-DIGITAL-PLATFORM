@@ -978,43 +978,17 @@
     },
     "ad6a3b0e85c71713": {
       "telegram": "pending",
-      "updatedAt": "2026-12-24T19:44:14+01:00"
+      "updatedAt": "2026-12-25T00:15:48+01:00"
     },
     "6c1fb242518ffb78": {
       "telegram": "pending",
-      "updatedAt": "2026-12-24T19:44:15+01:00"
+      "updatedAt": "2026-12-25T00:15:51+01:00"
     }
   },
   "lastNoNewsAt": "2026-12-24T19:44:10+01:00",
   "queuedNotifications": {
     "events": [],
     "telegram": [
-      {
-        "message": "📣 <b>جديد على موقع الرابطة!</b> 🔔\n🕒 2026-12-24 19:26 (توقيت الجزائر)\n\n━━━━━━━━━━━━━━\n\n🆕 <b>تحدّد موعد مباراة الجولة 14!</b> 📅\n⚽ شباب عين فكرون ⚔️ شباب ميلة\n🗓 السبت 2 يناير 2027\n⏰ 14:00 (توقيت الجزائر)\n⏳ بعد 8 أيام و18 ساعة\n📍 علاق عبد الرحمان\n\n🔥 هيا شباب ميلة! 🔴⚪ تابع التفاصيل من الأزرار 👇",
-        "buttons": [
-          [
-            {
-              "text": "🌐 افتح المنصة",
-              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/"
-            },
-            {
-              "text": "📊 الترتيب",
-              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/table"
-            }
-          ],
-          [
-            {
-              "text": "⚽ المباريات",
-              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/matches"
-            },
-            {
-              "text": "👕 التشكيلة",
-              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/squad"
-            }
-          ]
-        ],
-        "_attempts": 2
-      },
       {
         "message": "😴 <b>لا جديد حالياً</b> 🙌\n✅ فحصتُ موقع الرابطة الساعة 19:44 ولا توجد أي تغييرات 🔍\n📊 ترتيب شباب ميلة: <b>#2</b> · 28 نقطة 🎯\n⏳ المباراة القادمة: شباب عين فكرون ⚔️ شباب ميلة\n   🗓 السبت 2 يناير 2027 · ⏰ 14:00 — بعد 8 أيام و18 ساعة\n🔔 سأخبرك فور حدوث أي تحديث! 🚀",
         "buttons": [
@@ -1039,7 +1013,7 @@
             }
           ]
         ],
-        "_attempts": 1
+        "_attempts": 2
       }
     ]
   }
