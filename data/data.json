@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastUpdated": "2026-12-27T02:30:59+01:00",
+  "lastUpdated": "2026-12-27T09:50:20+01:00",
   "sourceUrls": {
     "club": "https://www.lirf.dz/ar/club/733",
     "ranking": "https://www.lirf.dz/ar/ranking",
@@ -6211,7 +6211,7 @@
     },
     {
       "playerId": null,
-      "clubId": "891",
+      "clubId": "732",
       "shirt": null,
       "goals": 17,
       "matches": null,
@@ -6229,11 +6229,24 @@
       "goals": 17,
       "matches": null,
       "name": {
+        "ar": "ضربات الجزاء",
+        "latin": "ضربات الجزاء",
+        "en": "ضربات الجزاء"
+      },
+      "rank": 8
+    },
+    {
+      "playerId": null,
+      "clubId": "891",
+      "shirt": null,
+      "goals": 17,
+      "matches": null,
+      "name": {
         "ar": "عرض الكل",
         "latin": "عرض الكل",
         "en": "عرض الكل"
       },
-      "rank": 8
+      "rank": 9
     },
     {
       "playerId": null,
@@ -6246,7 +6259,7 @@
         "latin": "عرض الكل",
         "en": "عرض الكل"
       },
-      "rank": 9
+      "rank": 10
     },
     {
       "playerId": null,
@@ -6259,26 +6272,13 @@
         "latin": "ضربات الجزاء",
         "en": "ضربات الجزاء"
       },
-      "rank": 10
+      "rank": 11
     },
     {
       "playerId": null,
       "clubId": "884",
       "shirt": null,
       "goals": 15,
-      "matches": null,
-      "name": {
-        "ar": "عرض الكل",
-        "latin": "عرض الكل",
-        "en": "عرض الكل"
-      },
-      "rank": 11
-    },
-    {
-      "playerId": null,
-      "clubId": "728",
-      "shirt": null,
-      "goals": 14,
       "matches": null,
       "name": {
         "ar": "عرض الكل",
@@ -6294,15 +6294,15 @@
       "goals": 14,
       "matches": null,
       "name": {
-        "ar": "ضربات الجزاء",
-        "latin": "ضربات الجزاء",
-        "en": "ضربات الجزاء"
+        "ar": "عرض الكل",
+        "latin": "عرض الكل",
+        "en": "عرض الكل"
       },
       "rank": 13
     },
     {
       "playerId": null,
-      "clubId": "732",
+      "clubId": "728",
       "shirt": null,
       "goals": 14,
       "matches": null,
