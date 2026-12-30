@@ -1051,6 +1051,10 @@
     "34596b81066b99d2": {
       "telegram": "pending",
       "updatedAt": "2026-12-30T01:37:38+01:00"
+    },
+    "5040afdb37c1fc4d": {
+      "telegram": "pending",
+      "updatedAt": "2026-12-30T08:54:59+01:00"
     }
   },
   "lastNoNewsAt": "2026-12-30T08:54:53+01:00",
@@ -1080,7 +1084,8 @@
               "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/squad"
             }
           ]
-        ]
+        ],
+        "_attempts": 1
       }
     ]
   }
