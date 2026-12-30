@@ -1053,9 +1053,35 @@
       "updatedAt": "2026-12-30T01:37:38+01:00"
     }
   },
-  "lastNoNewsAt": "2026-12-29T19:50:39+01:00",
+  "lastNoNewsAt": "2026-12-30T08:54:53+01:00",
   "queuedNotifications": {
     "events": [],
-    "telegram": []
+    "telegram": [
+      {
+        "message": "😴 <b>لا جديد حالياً</b> 🙌\n✅ فحصتُ موقع الرابطة الساعة 08:54 ولا توجد أي تغييرات 🔍\n📊 ترتيب شباب ميلة: <b>#2</b> · 31 نقطة 🎯\n⏳ المباراة القادمة: شباب عين فكرون ⚔️ شباب ميلة\n   🗓 السبت 2 يناير 2027 · ⏰ 14:00 — بعد 3 أيام و5 ساعات\n🔔 سأخبرك فور حدوث أي تحديث! 🚀",
+        "buttons": [
+          [
+            {
+              "text": "🌐 افتح المنصة",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/"
+            },
+            {
+              "text": "📊 الترتيب",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/table"
+            }
+          ],
+          [
+            {
+              "text": "⚽ المباريات",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/matches"
+            },
+            {
+              "text": "👕 التشكيلة",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/squad"
+            }
+          ]
+        ]
+      }
+    ]
   }
 }
