@@ -1050,60 +1050,12 @@
     },
     "34596b81066b99d2": {
       "telegram": "pending",
-      "updatedAt": "2026-12-29T21:45:20+01:00"
+      "updatedAt": "2026-12-30T01:37:38+01:00"
     }
   },
   "lastNoNewsAt": "2026-12-29T19:50:39+01:00",
   "queuedNotifications": {
-    "events": [
-      {
-        "kind": "kickoff",
-        "matchId": "226497",
-        "kickoff": "2026-12-26T14:00:00+01:00",
-        "tag": "cbm-ko-226497",
-        "url": "./#/home",
-        "ar": {
-          "title": "📅 موعد مباراة شباب ميلة — الجولة 13",
-          "body": "شباب ميلة ضد شباب الميلية · الموعد: 2026-12-26 14:00"
-        },
-        "fr": {
-          "title": "📅 Horaire du Match — Journée 13",
-          "body": "CBM Mila · Coup d'envoi : 2026-12-26 14:00"
-        },
-        "en": {
-          "title": "📅 Match Schedule — Round 13",
-          "body": "CBM Mila · Kickoff: 2026-12-26 14:00"
-        },
-        "eventKey": "226497:kickoff:2026-12-26T14:00:00+01:00"
-      }
-    ],
-    "telegram": [
-      {
-        "message": "😴 <b>لا جديد حالياً</b> 🙌\n✅ فحصتُ موقع الرابطة الساعة 19:50 ولا توجد أي تغييرات 🔍\n📊 ترتيب شباب ميلة: <b>#2</b> · 31 نقطة 🎯\n⏳ المباراة القادمة: شباب عين فكرون ⚔️ شباب ميلة\n   🗓 السبت 2 يناير 2027 · ⏰ 14:00 — بعد 3 أيام و18 ساعة\n🔔 سأخبرك فور حدوث أي تحديث! 🚀",
-        "buttons": [
-          [
-            {
-              "text": "🌐 افتح المنصة",
-              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/"
-            },
-            {
-              "text": "📊 الترتيب",
-              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/table"
-            }
-          ],
-          [
-            {
-              "text": "⚽ المباريات",
-              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/matches"
-            },
-            {
-              "text": "👕 التشكيلة",
-              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/squad"
-            }
-          ]
-        ],
-        "_attempts": 2
-      }
-    ]
+    "events": [],
+    "telegram": []
   }
 }
