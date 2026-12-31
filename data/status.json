@@ -1059,6 +1059,10 @@
     "ccdfc915e9d1085d": {
       "telegram": "pending",
       "updatedAt": "2026-12-30T23:05:09+01:00"
+    },
+    "8202e688d0cbba78": {
+      "telegram": "pending",
+      "updatedAt": "2026-12-31T03:41:40+01:00"
     }
   },
   "lastNoNewsAt": "2026-12-31T03:41:34+01:00",
@@ -1088,7 +1092,8 @@
               "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/squad"
             }
           ]
-        ]
+        ],
+        "_attempts": 1
       }
     ]
   }
