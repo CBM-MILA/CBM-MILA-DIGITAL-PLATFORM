@@ -1,8 +1,8 @@
 {
   "state": "degraded",
-  "consecutiveFailures": 1,
+  "consecutiveFailures": 2,
   "lastStateChange": "2027-01-01T18:32:13+01:00",
-  "lastError": "https://www.lirf.dz/ ← تعذر الاتصال (ConnectionError); https://www.lirf.dz/ar/match/226523 ← تعذر الاتصال (ConnectionError); https://www.lirf.dz/ar/match/226530 ← تعذر الاتصال (ConnectionError)",
+  "lastError": "https://www.lirf.dz/ ← تعذر الاتصال (ConnectionError); https://www.lirf.dz/ar/match/226506 ← تعذر الاتصال (ConnectionError); https://www.lirf.dz/ar/match/226515 ← تعذر الاتصال (ConnectionError)",
   "alertedHashes": [
     "2015e70ea0de0fcb",
     "42b7a6c46bbee227",
@@ -1085,7 +1085,7 @@
       "updatedAt": "2027-01-01T18:32:23+01:00"
     }
   },
-  "lastNoNewsAt": "2027-01-01T09:17:43+01:00",
+  "lastNoNewsAt": "2027-01-01T20:43:30+01:00",
   "queuedNotifications": {
     "events": [],
     "telegram": [
@@ -1140,6 +1140,31 @@
           ]
         ],
         "_attempts": 1
+      },
+      {
+        "message": "😴 <b>لا جديد حالياً</b> 🙌\n✅ فحصتُ موقع الرابطة الساعة 20:43 ولا توجد أي تغييرات 🔍\n📊 ترتيب شباب ميلة: <b>#2</b> · 31 نقطة 🎯\n⏳ المباراة القادمة: شباب عين فكرون ⚔️ شباب ميلة\n   🗓 السبت 2 يناير 2027 · ⏰ 14:00 — بعد 17 ساعة و16 دقيقة\n⚠️ ملاحظة: تعذّرت قراءة 6 صفحة من الموقع، وسأعيد المحاولة 🔄\n🔔 سأخبرك فور حدوث أي تحديث! 🚀",
+        "buttons": [
+          [
+            {
+              "text": "🌐 افتح المنصة",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/"
+            },
+            {
+              "text": "📊 الترتيب",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/table"
+            }
+          ],
+          [
+            {
+              "text": "⚽ المباريات",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/matches"
+            },
+            {
+              "text": "👕 التشكيلة",
+              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/squad"
+            }
+          ]
+        ]
       }
     ]
   }
