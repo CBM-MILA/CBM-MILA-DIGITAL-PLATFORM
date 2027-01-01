@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastUpdated": "2027-01-01T09:17:43+01:00",
+  "lastUpdated": "2027-01-01T18:32:13+01:00",
   "sourceUrls": {
     "club": "https://www.lirf.dz/ar/club/733",
     "ranking": "https://www.lirf.dz/ar/ranking",
@@ -5439,7 +5439,7 @@
     {
       "id": "226515",
       "round": 15,
-      "kickoff": null,
+      "kickoff": "2027-01-08T14:45:00+01:00",
       "venue": "Stade Belkacem Belaid, Mila",
       "home": "733",
       "away": "849",
