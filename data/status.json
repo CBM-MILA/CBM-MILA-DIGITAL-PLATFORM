@@ -1094,43 +1094,17 @@
     },
     "7dc5c6b3a5dd35d1": {
       "telegram": "pending",
-      "updatedAt": "2027-01-02T14:50:58+01:00"
+      "updatedAt": "2027-01-02T19:13:16+01:00"
     },
     "faaf335bafc3a58f": {
       "telegram": "pending",
-      "updatedAt": "2027-01-02T14:51:01+01:00"
+      "updatedAt": "2027-01-02T19:13:19+01:00"
     }
   },
   "lastNoNewsAt": "2027-01-02T14:50:50+01:00",
   "queuedNotifications": {
     "events": [],
     "telegram": [
-      {
-        "message": "😴 <b>لا جديد حالياً</b> 🙌\n✅ فحصتُ موقع الرابطة الساعة 07:10 ولا توجد أي تغييرات 🔍\n📊 ترتيب شباب ميلة: <b>#2</b> · 31 نقطة 🎯\n⏳ المباراة القادمة: شباب عين فكرون ⚔️ شباب ميلة\n   🗓 السبت 2 يناير 2027 · ⏰ 14:00 — بعد 6 ساعات و49 دقيقة\n🔔 سأخبرك فور حدوث أي تحديث! 🚀",
-        "buttons": [
-          [
-            {
-              "text": "🌐 افتح المنصة",
-              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/"
-            },
-            {
-              "text": "📊 الترتيب",
-              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/table"
-            }
-          ],
-          [
-            {
-              "text": "⚽ المباريات",
-              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/matches"
-            },
-            {
-              "text": "👕 التشكيلة",
-              "url": "https://cbm-mila.github.io/CBM-MILA-DIGITAL-PLATFORM/#/squad"
-            }
-          ]
-        ],
-        "_attempts": 2
-      },
       {
         "message": "😴 <b>لا جديد حالياً</b> 🙌\n✅ فحصتُ موقع الرابطة الساعة 14:50 ولا توجد أي تغييرات 🔍\n📊 ترتيب شباب ميلة: <b>#2</b> · 31 نقطة 🎯\n⏳ المباراة القادمة: شباب ميلة ⚔️ النجم الرياضي فرفوس بئر العاتر\n   🗓 الجمعة 8 يناير 2027 · ⏰ 14:45 — بعد 5 أيام و23 ساعة\n⚠️ ملاحظة: تعذّرت قراءة 4 صفحة من الموقع، وسأعيد المحاولة 🔄\n🔔 سأخبرك فور حدوث أي تحديث! 🚀",
         "buttons": [
@@ -1155,7 +1129,7 @@
             }
           ]
         ],
-        "_attempts": 1
+        "_attempts": 2
       }
     ]
   }
