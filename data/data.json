@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastUpdated": "2027-01-02T07:10:30+01:00",
+  "lastUpdated": "2027-01-02T14:50:50+01:00",
   "sourceUrls": {
     "club": "https://www.lirf.dz/ar/club/733",
     "ranking": "https://www.lirf.dz/ar/ranking",
@@ -137,7 +137,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/62230",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 13,
+        "appearances": 14,
         "goals": 0,
         "yellowCards": 0,
         "redCards": 0
@@ -159,7 +159,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/129241",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 1,
+        "appearances": 2,
         "goals": 0,
         "yellowCards": 0,
         "redCards": 0
@@ -181,7 +181,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/72760",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 10,
+        "appearances": 11,
         "goals": 0,
         "yellowCards": 1,
         "redCards": 0
@@ -203,7 +203,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/42007",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 10,
+        "appearances": 11,
         "goals": 0,
         "yellowCards": 1,
         "redCards": 0
@@ -225,7 +225,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/36975",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 13,
+        "appearances": 14,
         "goals": 0,
         "yellowCards": 1,
         "redCards": 0
@@ -247,7 +247,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/46519",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 12,
+        "appearances": 13,
         "goals": 0,
         "yellowCards": 3,
         "redCards": 0
@@ -269,7 +269,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/58378",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 13,
+        "appearances": 14,
         "goals": 0,
         "yellowCards": 1,
         "redCards": 0
@@ -291,7 +291,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/44171",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 12,
+        "appearances": 13,
         "goals": 0,
         "yellowCards": 0,
         "redCards": 0
@@ -313,7 +313,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/47553",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 12,
+        "appearances": 13,
         "goals": 1,
         "yellowCards": 4,
         "redCards": 0
@@ -335,7 +335,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/42302",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 11,
+        "appearances": 12,
         "goals": 0,
         "yellowCards": 0,
         "redCards": 0
@@ -357,7 +357,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/40940",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 13,
+        "appearances": 14,
         "goals": 0,
         "yellowCards": 1,
         "redCards": 0
@@ -379,7 +379,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/377274",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 13,
+        "appearances": 14,
         "goals": 7,
         "yellowCards": 2,
         "redCards": 0
@@ -401,7 +401,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/52968",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 8,
+        "appearances": 9,
         "goals": 0,
         "yellowCards": 0,
         "redCards": 0
@@ -445,7 +445,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/14596",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 6,
+        "appearances": 7,
         "goals": 0,
         "yellowCards": 0,
         "redCards": 0
@@ -467,7 +467,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/48886",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 12,
+        "appearances": 13,
         "goals": 0,
         "yellowCards": 2,
         "redCards": 0
@@ -489,7 +489,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/130839",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 9,
+        "appearances": 10,
         "goals": 1,
         "yellowCards": 2,
         "redCards": 0
@@ -577,7 +577,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/40725",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 9,
+        "appearances": 10,
         "goals": 2,
         "yellowCards": 1,
         "redCards": 0
@@ -621,7 +621,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/49698",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 13,
+        "appearances": 14,
         "goals": 8,
         "yellowCards": 2,
         "redCards": 0
@@ -643,7 +643,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/43990",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 9,
+        "appearances": 10,
         "goals": 2,
         "yellowCards": 0,
         "redCards": 0
@@ -687,7 +687,7 @@
       "sourceUrl": "https://www.lirf.dz/ar/player/51164",
       "lastFetchedAt": "2026-10-23T22:30:00+01:00",
       "stats": {
-        "appearances": 12,
+        "appearances": 13,
         "goals": 4,
         "yellowCards": 2,
         "redCards": 0
